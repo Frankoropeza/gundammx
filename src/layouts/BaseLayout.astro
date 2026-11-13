@@ -11,8 +11,26 @@ interface Props {
   tipo?: 'website' | 'article';
   noindex?: boolean;
   schemas?: unknown[];
+  imagen?: string;
+  imagenAlt?: string;
+  fechaPublicacion?: Date | string;
+  fechaModificacion?: Date | string;
+  seccion?: string;
+  etiquetas?: string[];
 }
-const { titulo, descripcion, tipo = 'website', noindex = false, schemas = [] } = Astro.props;
+const {
+  titulo,
+  descripcion,
+  tipo = 'website',
+  noindex = false,
+  schemas = [],
+  imagen,
+  imagenAlt,
+  fechaPublicacion,
+  fechaModificacion,
+  seccion,
+  etiquetas,
+} = Astro.props;
 const base = { site: Astro.site, url: Astro.url.pathname };
 const todos = [schemaSitio(base), schemaOrganizacion(base), ...schemas];
 ---
@@ -28,7 +46,19 @@ const todos = [schemaSitio(base), schemaOrganizacion(base), ...schemas];
     <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-wght-normal.woff2" crossorigin />
     <link rel="preload" as="font" type="font/woff2" href="/fonts/jetbrains-mono-latin-wght-normal.woff2" crossorigin />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <SEO titulo={titulo} descripcion={descripcion} tipo={tipo} noindex={noindex} schemas={todos} />
+    <SEO
+      titulo={titulo}
+      descripcion={descripcion}
+      tipo={tipo}
+      noindex={noindex}
+      schemas={todos}
+      imagen={imagen}
+      imagenAlt={imagenAlt}
+      fechaPublicacion={fechaPublicacion}
+      fechaModificacion={fechaModificacion}
+      seccion={seccion}
+      etiquetas={etiquetas}
+    />
     <slot name="head" />
   </head>
   <body class="flex min-h-screen flex-col">

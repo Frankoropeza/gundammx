@@ -1,5 +1,5 @@
 ---
-titulo: "SEED FREEDOM ZERO ya tiene fecha: 15 de enero de 2027 en Japón"
+titulo: 'SEED FREEDOM ZERO: estreno en Japón el 15 de enero'
 descripcion: Bandai Namco Filmworks anunció en New York Comic Con las fechas de la precuela de SEED FREEDOM, con nuevo tráiler y elenco en inglés. Para México aún no hay fecha.
 fecha: 2026-10-09
 categoria: anime

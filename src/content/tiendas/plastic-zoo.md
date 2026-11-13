@@ -70,16 +70,11 @@ evidencias:
     cita: Listado de marcas de la portada
     fecha: '2026-09-08'
     vigencia_meses: 3
-  - afirmacion: Anuncia preventas en su navegación, pero la página de preventas devolvía 404
-    url: https://plastic-zoo.com/pages/preventas
-    cita: Enlace del menú, sin destino válido
-    fecha: '2026-09-08'
-    vigencia_meses: 6
-  - afirmacion: Su colección de preventas activas también devolvía 404
-    url: https://plastic-zoo.com/collections/preventas-activas
-    cita: Colección anunciada, sin destino válido
-    fecha: '2026-09-08'
-    vigencia_meses: 6
+  - afirmacion: La portada muestra una sección Pre-Order con productos disponibles para preventa
+    url: https://plastic-zoo.com/
+    cita: Sección Pre-Order de la portada
+    fecha: '2026-11-12'
+    vigencia_meses: 3
 faq:
   - pregunta: ¿Dónde está Plastic Zoo y se puede recoger ahí?
     respuesta: >-
@@ -118,7 +113,7 @@ verificacion:
     completo, las paqueterías y los costos de envío, que sí están publicados en su política de envío.
     No publica teléfono, correo ni horarios de atención.
 alta: '2026-09-04'
-actualizada: '2026-09-08'
+actualizada: '2026-11-12'
 ---
 
 Plastic Zoo es una tienda potosina con punto físico en el Centro y venta en línea. Le sirve a quien
@@ -135,7 +130,7 @@ formas de pago, incluidas Apple Pay, Google Pay y Shop Pay.
 
 Tres cosas antes de comprar. El envío se paga siempre: 169 pesos el nacional estándar, 199.99 el
 express y 85 el local. No hay umbral de envío gratis, así que ese costo se suma a cualquier pedido,
-del más caro al más barato. Anuncia preventas, pero sus dos páginas de preventas devolvían error y
-no publica ninguna política escrita. Y sobre el origen del producto, no encontramos documento de
+del más caro al más barato. La portada muestra productos en preventa, pero no verificamos una política
+escrita propia para esa modalidad. Y sobre el origen del producto, no encontramos documento de
 distribución autorizada ni prueba del canal por el que compra, así que esta ficha lo deja como no
 verificado en lugar de suponerlo.

@@ -37,7 +37,7 @@ referencias:
   - titulo: 'Netflix — ficha de la película (idiomas de audio y subtítulos)'
     url: 'https://www.netflix.com/title/82854665'
   - titulo: 'Mobile Suit Gundam Hathaway''s Flash — Wikipedia (trilogía, sinopsis y estreno de la primera película en Netflix)'
-    url: 'https://en.wikipedia.org/wiki/Mobile_Suit_Gundam_Hathaway%27s_Flash'
+    url: 'https://en.wikipedia.org/wiki/Mobile_Suit_Gundam%3A_Hathaway%27s_Flash'
   - titulo: 'ComicBook — el director de Hathaway habla de la tercera parte (enero de 2026)'
     url: 'https://comicbook.com/anime/news/gundam-director-shares-update-on-hathaway-franchise/'
 imagen: ../../assets/cc-art-gundam-hathaway-2-sorcery-of-nymph-circe.jpg

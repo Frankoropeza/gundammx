@@ -9,6 +9,12 @@
  */
 import { readFileSync, readdirSync, existsSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import {
+  auditarDocumentoSeo,
+  auditarProfundidadEnlaces,
+  auditarSitioSeo,
+  extraerDocumentoSeo,
+} from '../src/lib/seo-auditoria.ts';
 
 /**
  * Inventario de rutas versionado en el repo. Cada build lo compara y avisa qué
@@ -46,6 +52,7 @@ const esEditorial = (url) =>
   url.split('/').filter(Boolean).length >= 2;
 
 const DIST = 'dist';
+const ORIGEN = process.env.PUBLIC_SITE_URL ?? 'https://gundam.mx';
 const errores = [];
 const avisos = [];
 const err = (u, m) => errores.push(`${u}: ${m}`);
@@ -69,8 +76,9 @@ const limpiar = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(
 
 const docs = archivos.map((f) => {
   const html = readFileSync(f, 'utf8');
+  const url = urlDe(f);
   return {
-    url: urlDe(f),
+    url,
     redireccion: /http-equiv="refresh"/i.test(html),
     titulo: limpiar((html.match(/<title>([\s\S]*?)<\/title>/) ?? [, ''])[1]),
     desc: limpiar((html.match(/<meta name="description" content="([\s\S]*?)"/) ?? [, ''])[1]),
@@ -79,6 +87,7 @@ const docs = archivos.map((f) => {
     hrefs: [...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]),
     jsonld: [...html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]),
     canonicals: (html.match(/rel="canonical"/g) ?? []).length,
+    seo: extraerDocumentoSeo(html, url),
   };
 });
 const existentes = new Set(docs.map((d) => d.url));
@@ -116,7 +125,6 @@ const huerfanas = [];
 for (const f of fichas) {
   const desde = [...(entrantes.get(f.url) ?? [])].filter(esEditorial);
   if (desde.length === 0) { huerfanas.push(f.url); avi(f.url, 'ficha huérfana: 0 enlaces editoriales entrantes'); }
-  else if (desde.length < 3) avi(f.url, `sólo ${desde.length} enlace(s) editorial(es) entrante(s): ${desde.join(', ')}`);
 }
 
 /* -------- 3. títulos, descripciones, h1 -------- */
@@ -142,6 +150,16 @@ for (const d of docs) {
     }
   }
   if (d.canonicals !== 1) err(d.url, `${d.canonicals} etiquetas canonical (debe haber exactamente 1)`);
+}
+
+/* -------- 3c. SEO social, semántica, anchors y fragmentos -------- */
+const problemasSeo = [
+  ...docs.flatMap((d) => auditarDocumentoSeo(d.seo, ORIGEN)),
+  ...auditarSitioSeo(docs.map((d) => d.seo)),
+  ...auditarProfundidadEnlaces(docs.map((d) => d.seo)),
+];
+for (const problema of problemasSeo) {
+  err(problema.url, `[${problema.codigo}] ${problema.mensaje}`);
 }
 
 /* -------- 4. metas duplicadas entre páginas indexables -------- */

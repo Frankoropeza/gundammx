@@ -47,6 +47,9 @@ imagen_credito: gen-art-videojuegos-de-gundam-que-puedes-jugar-hoy
 > **Nota de vigencia.** Precios y estado de servicio verificados en Steam México el **9 de septiembre de 2026**. Un juego con servidores en línea puede cambiar de estado sin aviso; confirma en la tienda antes de comprar.
 
 Gundam tiene más de tres décadas de videojuegos, pero no todos siguen en pie. Esta es la lista de lo que realmente puedes comprar o jugar hoy, con plataforma y precio verificado —no un catálogo histórico completo.
+Si antes quieres ubicar personajes, universos y series, la guía sobre
+[qué Gundam ver primero](/articulos/cual-gundam-ver-primero/) ofrece un punto de entrada sin exigir conocer toda la
+cronología.
 
 ## Gratis: Mobile Suit Gundam Battle Operation 2
 

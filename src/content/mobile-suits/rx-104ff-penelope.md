@@ -11,7 +11,7 @@ relacionados:
 kits: []
 codigo: MS-UC-RX-104FF
 fuentes:
-  - "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam_Hathaway%27s_Flash"
+  - "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam%3A_Hathaway%27s_Flash"
 estado_editorial: verificado
 actualizado: '2026-09-18'
 imagen: ../../assets/cc-ms-rx-104ff-penelope.jpg

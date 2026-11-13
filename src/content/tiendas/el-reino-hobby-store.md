@@ -1,6 +1,6 @@
 ---
 nombre: El Reino Hobby Store
-descripcion_corta: Tienda tapatía de coleccionables y modelismo con categoría dedicada a Gunpla, cinco perfiles sociales publicados y envío nacional.
+descripcion_corta: Tienda tapatía de coleccionables y modelismo con categoría dedicada a Gunpla, cuatro perfiles sociales publicados y envío nacional.
 esquema_version: 2
 veredicto: 'Maneja Gunpla junto a otras líneas de model kit y lista marcas asociadas a pintura, aunque su surtido de pintura no está verificado. No publica domicilio, teléfono ni horarios.'
 tipo: hibrida
@@ -16,8 +16,7 @@ redes:
   facebook: https://www.facebook.com/elreino.mx
   instagram: https://www.instagram.com/reinohobbystore
   tiktok: https://www.tiktok.com/@reinohobbystore
-  youtube: https://www.youtube.com/reinohobbystore
-  x: https://twitter.com/reinohobbystore
+  youtube: https://www.youtube.com/channel/UCMFbKOUQHKzGlWHfGQ8RFSw
 vende_gunpla: si
 maneja_preventa: true
 origen_producto: no_verificado
@@ -85,7 +84,7 @@ verificacion:
     a las demás fichas. Ambas marcas quedan registradas en otras_lineas y explicadas en la FAQ.
     origen_producto queda en "no_verificado". No publica domicilio, teléfono, correo ni horarios.
 alta: '2026-09-04'
-actualizada: '2026-09-08'
+actualizada: '2026-11-12'
 ---
 
 El Reino Hobby Store es una tienda tapatía que cruza coleccionable y modelismo, con categoría explícita
@@ -104,4 +103,4 @@ Su punto flaco es el expediente de contacto y logística. No publica domicilio, 
 correo ni horarios de atención: lo único que declara es la ciudad. Tampoco publica con qué paqueterías
 envía ni si hay umbral de envío gratis. Sus preavisos y preventas no vienen con política escrita. Y no
 hay documento ni declaración del canal por el que compra, así que el origen del producto queda como no
-verificado. Publica cinco perfiles sociales, y por ahí es por donde hay que preguntar.
+verificado. Publica cuatro perfiles sociales activos, y por ahí es por donde hay que preguntar.

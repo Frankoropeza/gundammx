@@ -1,5 +1,5 @@
 ---
-titulo: Arranca GUNDAMMX, el directorio de tiendas de Gundam en México
+titulo: 'GUNDAMMX: directorio de tiendas Gundam en México'
 descripcion: Qué es este proyecto, qué problema intenta resolver y con qué reglas vamos a publicar.
 fecha: 2026-09-04
 categoria: directorio

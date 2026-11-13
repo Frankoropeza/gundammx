@@ -1,11 +1,9 @@
 ---
 import type { GetStaticPaths, InferGetStaticPropsType } from 'astro';
+import { getImage } from 'astro:assets';
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Breadcrumbs from '@components/Breadcrumbs.astro';
-import Figura from '@components/Figura.astro';
-import MetadataRow from '@components/MetadataRow.astro';
-import RelatedContent from '@components/RelatedContent.astro';
 import InvitacionForo from '@components/InvitacionForo.astro';
 import ArticleEditorialHero from '@components/ArticleEditorialHero.astro';
 import ArticleTableOfContents from '@components/ArticleTableOfContents.astro';
@@ -18,6 +16,17 @@ import { categoriasAbiertas, urlCategoria } from '@lib/categorias';
 import { categoriaForoArticulo } from '@lib/foro';
 import { tiendasActivas } from '@lib/directorio';
 import { seleccionarArticulosRelacionados } from '@lib/articulos-relacionados';
+import { construirRutaGuiasArmado, esGuiaArmado } from '@lib/guias-armado';
+import {
+  construirRutaEditorial,
+  contextoHeroArticulo,
+  detectarGradoActual,
+  esContextoGunpla,
+  recursosEditoriales,
+  seleccionarAprendizajes,
+  seleccionarRelacionadosSidebar,
+} from '@lib/articulo-editorial';
+import { contarPalabrasEditoriales } from '@lib/seo-articulo';
 
 export const getStaticPaths = (async () => {
   const rutaPrimerGunpla = [
@@ -33,28 +42,65 @@ export const getStaticPaths = (async () => {
     tiendasActivas(),
   ]);
   const abiertas = (await categoriasAbiertas()).map((c) => c.id);
-  return Promise.all(articulos.map(async (a) => ({
-    params: { id: a.id },
-    props: {
-      articulo: a,
-      series: await entradasPorIds('series', a.data.series),
-      otros: seleccionarArticulosRelacionados(a, articulos, 5),
-      ruta: rutaPrimerGunpla.map((id) => articulos.find((articulo) => articulo.id === id)).filter(Boolean),
-      grados: grados.sort((x, y) => x.data.orden - y.data.orden),
-      kitsRelacionados: kits.filter((kit) => a.data.kits_relacionados.includes(kit.id)),
-      tiendasRelacionadas: tiendas.filter((tienda) => a.data.tiendas_relacionadas.includes(tienda.id)),
-      hubAbierto: abiertas.includes(a.data.categoria),
-    },
-  })));
+  const rutaCurada = rutaPrimerGunpla
+    .map((id) => articulos.find((articulo) => articulo.id === id))
+    .filter((articulo): articulo is (typeof articulos)[number] => Boolean(articulo));
+  const gradosOrdenados = grados.sort((x, y) => x.data.orden - y.data.orden);
+
+  return Promise.all(articulos.map(async (a) => {
+    const otros = seleccionarArticulosRelacionados(a, articulos, 9);
+    const rutaTaller = esGuiaArmado(a.id);
+    return {
+      params: { id: a.id },
+      props: {
+        articulo: a,
+        series: await entradasPorIds('series', a.data.series),
+        otros,
+        ruta: rutaTaller
+          ? construirRutaGuiasArmado(a.id, articulos)
+          : construirRutaEditorial(a, otros, rutaCurada),
+        rutaPrincipiante: rutaPrimerGunpla.includes(a.id),
+        rutaTaller,
+        grados: gradosOrdenados,
+        kitsRelacionados: kits.filter((kit) => a.data.kits_relacionados.includes(kit.id)),
+        tiendasRelacionadas: tiendas.filter((tienda) => a.data.tiendas_relacionadas.includes(tienda.id)),
+        hubAbierto: abiertas.includes(a.data.categoria),
+      },
+    };
+  }));
 }) satisfies GetStaticPaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
-const { articulo, series, otros, ruta, grados, kitsRelacionados, tiendasRelacionadas, hubAbierto } = Astro.props;
+const {
+  articulo,
+  series,
+  otros,
+  ruta,
+  rutaPrincipiante,
+  rutaTaller,
+  grados,
+  kitsRelacionados,
+  tiendasRelacionadas,
+  hubAbierto,
+} = Astro.props;
 const d = articulo.data;
 const { Content, headings } = await render(articulo);
 const categoria = CATEGORIAS[d.categoria];
-const plantillaEditorial = articulo.id === 'entry-grade-que-es';
 const base = { site: Astro.site, url: Astro.url.pathname };
+const fechaActualizada = d.actualizada && !Number.isNaN(Date.parse(d.actualizada))
+  ? new Date(d.actualizada)
+  : undefined;
+const actualizada = fechaActualizada && d.actualizada !== d.fecha.toISOString().slice(0, 10)
+  ? d.actualizada
+  : undefined;
+const imagenSocial = d.imagen
+  ? await getImage({ src: d.imagen, width: 1200, height: 675, fit: 'cover', format: 'avif', quality: 58 })
+  : undefined;
+const temasSchema = [
+  categoria.nombre,
+  ...d.universos.map((universo) => nombreUniverso(universo)),
+  ...series.map((serie) => serie.data.titulo),
+];
 const migas = [
   { nombre: 'Artículos', href: '/articulos/' },
   ...(hubAbierto ? [{ nombre: categoria.nombre, href: urlCategoria(d.categoria) }] : []),
@@ -66,28 +112,55 @@ const schemas = [
     titulo: d.titulo,
     descripcion: d.resumen,
     fecha: d.fecha,
-    actualizada: d.actualizada && !Number.isNaN(Date.parse(d.actualizada)) ? new Date(d.actualizada) : undefined,
+    actualizada: fechaActualizada,
     autor: d.autor,
+    imagen: imagenSocial?.src,
+    seccion: categoria.nombre,
+    keywordPrincipal: d.keyword_principal,
+    keywordsSecundarias: d.keywords_secundarias,
+    temas: temasSchema,
+    palabras: contarPalabrasEditoriales(articulo.body ?? ''),
+    citas: d.referencias.map((referencia) => referencia.url),
   }),
   ...(d.faq.length ? [schemaFAQ(d.faq)] : []),
 ];
 const tituloSeo = d.seo?.titulo ?? componerTitulo(d.titulo, categoria.nombre);
 const descripcionSeo = d.seo?.descripcion ?? descripcionFicha(d.resumen, 'Guía publicada en Gundam México.');
 const categoriaForo = categoriaForoArticulo(d);
-const actualizada = d.actualizada && !Number.isNaN(Date.parse(d.actualizada)) && d.actualizada !== d.fecha.toISOString().slice(0, 10)
-  ? d.actualizada
-  : undefined;
 const nivel = d.nivel ? d.nivel.charAt(0).toUpperCase() + d.nivel.slice(1) : 'General';
+const aprendizajes = seleccionarAprendizajes(headings);
+const contextoGunpla = esContextoGunpla(d);
+const gradoActual = detectarGradoActual(articulo, grados);
+const gradoActualData = grados.find((grado) => grado.id === gradoActual);
 const rutaSidebar = ruta.map((item) => ({
-  titulo: item!.data.titulo,
-  href: `/articulos/${item!.id}/`,
-  actual: item!.id === articulo.id,
+  titulo: item.data.titulo,
+  href: `/articulos/${item.id}/`,
+  actual: item.id === articulo.id,
 }));
-const gradosSidebar = grados.map((grado) => ({
+const contextoSidebar = [
+  ...(hubAbierto ? [{
+    titulo: `Más sobre ${categoria.nombre}`,
+    href: urlCategoria(d.categoria),
+    meta: 'Colección editorial',
+  }] : []),
+  ...d.universos.map((universo) => ({
+    titulo: nombreUniverso(universo),
+    href: `/universos/${universo}/`,
+    meta: 'Universo',
+  })),
+  ...series.map((serie) => ({
+    titulo: serie.data.titulo,
+    href: `/series/${serie.id}/`,
+    meta: `${serie.data.anio} · ${FORMATO[serie.data.formato]}`,
+  })),
+]
+  .filter((item, index, todos) => todos.findIndex((otro) => otro.href === item.href) === index)
+  .slice(0, 6);
+const gradosSidebar = (contextoGunpla ? grados : []).map((grado) => ({
   titulo: `${grado.data.etiqueta} · ${grado.data.nombre}`,
   href: `/gunpla/${grado.id}/`,
   meta: grado.data.escala,
-  actual: grado.id === 'entry-grade',
+  actual: grado.id === gradoActual,
 }));
 const kitsSidebar = kitsRelacionados.map((kit) => {
   const observado = [...kit.data.precio_mx_observado].sort((a, b) => b.fecha.localeCompare(a.fecha))[0];
@@ -102,135 +175,137 @@ const tiendasSidebar = tiendasRelacionadas.map((tienda) => ({
   href: `/tienda/${tienda.id}/`,
   meta: `${tienda.data.descripcion_corta}${tienda.data.envio_nacional ? ' Envío nacional registrado.' : ''}`,
 }));
-const relacionadosSidebar = otros.map((item) => ({
+const relacionadosSidebar = seleccionarRelacionadosSidebar(articulo, otros, ruta, 5).map((item) => ({
   titulo: item.data.titulo,
   href: `/articulos/${item.id}/`,
   meta: `${CATEGORIAS[item.data.categoria].nombre} · ${item.data.lectura_min} min`,
 }));
+const recursosSidebar = recursosEditoriales(d.categoria, [
+  `/articulos/${articulo.id}/`,
+  ...rutaSidebar.map((item) => item.href),
+  ...contextoSidebar.map((item) => item.href),
+  ...relacionadosSidebar.map((item) => item.href),
+]);
+const etiquetasHero = [
+  { texto: nivel },
+  ...(hubAbierto ? [{ texto: categoria.nombre, href: urlCategoria(d.categoria) }] : []),
+  ...d.universos.map((universo) => ({ texto: nombreUniverso(universo), href: `/universos/${universo}/` })),
+  ...series.map((serie) => ({ texto: serie.data.titulo, href: `/series/${serie.id}/` })),
+]
+  .filter((etiqueta, index, todas) => todas.findIndex((otra) => otra.texto === etiqueta.texto) === index)
+  .slice(0, 4);
+const accionPrincipal = contextoGunpla
+  ? { texto: 'Comparar todos los grados', href: '/articulos/grados-de-gunpla/' }
+  : series[0]
+    ? { texto: `Ver ${series[0].data.titulo}`, href: `/series/${series[0].id}/` }
+    : d.universos[0]
+      ? { texto: `Explorar ${nombreUniverso(d.universos[0])}`, href: `/universos/${d.universos[0]}/` }
+      : hubAbierto
+        ? { texto: `Explorar ${categoria.nombre}`, href: urlCategoria(d.categoria) }
+        : { texto: 'Explorar artículos', href: '/articulos/' };
+const accionSecundaria = gradoActualData
+  ? { texto: `Ver ${gradoActualData.data.nombre}`, href: `/gunpla/${gradoActualData.id}/` }
+  : contextoGunpla
+    ? { texto: 'Explorar Gunpla', href: '/gunpla/' }
+    : { texto: 'Todos los artículos', href: '/articulos/' };
+const accionesHero = [
+  { ...accionPrincipal, principal: true },
+  ...(accionSecundaria.href !== accionPrincipal.href ? [accionSecundaria] : []),
+];
+const contextoHero = contextoHeroArticulo({
+  id: articulo.id,
+  titulo: d.titulo,
+  categoria: d.categoria,
+  keywordPrincipal: d.keyword_principal,
+  aprendizajes,
+  acciones: accionesHero,
+});
 ---
-<BaseLayout titulo={tituloSeo} descripcion={descripcionSeo} tipo="article" schemas={schemas}>
+<BaseLayout
+  titulo={tituloSeo}
+  descripcion={descripcionSeo}
+  tipo="article"
+  schemas={schemas}
+  imagen={imagenSocial?.src}
+  imagenAlt={d.imagen_alt}
+  fechaPublicacion={d.fecha}
+  fechaModificacion={fechaActualizada ?? d.fecha}
+  seccion={categoria.nombre}
+  etiquetas={[d.keyword_principal, ...d.keywords_secundarias].filter((etiqueta): etiqueta is string => Boolean(etiqueta))}
+>
   <Breadcrumbs items={migas} />
-  {plantillaEditorial ? (
-    <article>
-      <ArticleEditorialHero
-        categoria={categoria.nombre}
-        fecha={fechaLarga(d.fecha)}
-        actualizada={actualizada ? fechaLarga(actualizada) : undefined}
-        lectura={d.lectura_min}
-        titulo={d.titulo}
-        resumen={d.resumen}
-        autor={d.autor}
-        nivel={nivel}
-        referencias={d.referencias.length}
-        aprendizajes={[
-          'Qué cambia cuando las piezas pueden separarse del marco sin comprar herramientas.',
-          'Cómo comparar Entry Grade con High Grade sin tratar un grado como mejor que el otro.',
-          'En qué casos funciona como primer kit y cuándo conviene pasar directo a High Grade.',
-          'Qué revisar antes de elegir un modelo y cuál puede ser el siguiente paso del hobby.',
-        ]}
-        etiquetas={[
-          { texto: 'Principiante' },
-          { texto: 'Escala 1/144', href: '/articulos/escalas-de-gunpla-explicadas/' },
-          { texto: 'Entry Grade', href: '/gunpla/entry-grade/' },
-          { texto: 'Sin pegamento' },
-        ]}
-        acciones={[
-          { texto: 'Comparar todos los grados', href: '/articulos/grados-de-gunpla/', principal: true },
-          { texto: 'Ver kits Entry Grade', href: '/gunpla/entry-grade/' },
-        ]}
-        imagen={d.imagen}
-        imagenAlt={d.imagen_alt}
-        imagenCredito={d.imagen_credito}
-        codigo={`ART-${articulo.id.toUpperCase().slice(0, 18)}`}
-      />
+  <article>
+    <ArticleEditorialHero
+      categoria={categoria.nombre}
+      fecha={fechaLarga(d.fecha)}
+      actualizada={actualizada ? fechaLarga(actualizada) : undefined}
+      lectura={d.lectura_min}
+      titulo={d.titulo}
+      resumen={d.resumen}
+      autor={d.autor}
+      nivel={nivel}
+      referencias={d.referencias.length}
+      aprendizajes={aprendizajes}
+      etiquetas={etiquetasHero}
+      acciones={accionesHero}
+      contexto={contextoHero}
+      mostrarMetadatos={!contextoHero.ocultarMetadatos}
+      imagen={d.imagen}
+      imagenAlt={d.imagen_alt}
+      imagenCredito={d.imagen_credito}
+      codigo={`ART-${articulo.id.toUpperCase().slice(0, 18)}`}
+    />
 
-      <div class="grid-page py-12 md:py-16">
-        <ArticleTableOfContents headings={headings} movil />
-        <div class="mt-8 grid gap-12 lg:mt-0 lg:grid-cols-12 lg:gap-16">
-          <div class="min-w-0 lg:col-span-8">
-            <div class="prose-ed prose-ed-ancha"><Content /></div>
-            {d.faq.length > 0 && (
-              <section class="mt-14 border-t border-line pt-8">
-                <p class="class-line">Respuestas rápidas</p>
-                <h2 class="display mt-4 text-3xl">Preguntas frecuentes</h2>
-                <dl class="mt-7 divide-y divide-line border-y border-line">
-                  {d.faq.map((f, index) => (
-                    <div class="grid gap-2 py-6 sm:grid-cols-[2rem_1fr] sm:gap-4">
-                      <span class="folio pt-1">{String(index + 1).padStart(2, '0')}</span>
-                      <div>
-                        <dt class="font-medium text-ink">{f.pregunta}</dt>
-                        <dd class="mt-2 leading-relaxed text-ink-2 text-pretty">{f.respuesta}</dd>
-                      </div>
+    <div class="grid-page py-12 md:py-16">
+      <ArticleTableOfContents headings={headings} movil />
+      <div class="mt-8 grid gap-12 lg:mt-0 lg:grid-cols-12 lg:gap-16">
+        <div class="min-w-0 lg:col-span-8">
+          <div class="prose-ed prose-ed-ancha"><Content /></div>
+          {d.faq.length > 0 && (
+            <section class="mt-14 border-t border-line pt-8">
+              <p class="class-line">Respuestas rápidas</p>
+              <h2 class="display mt-4 text-3xl">Preguntas frecuentes</h2>
+              <ol class="mt-7 divide-y divide-line border-y border-line" data-article-faq>
+                {d.faq.map((f, index) => (
+                  <li class="grid gap-2 py-6 sm:grid-cols-[2rem_1fr] sm:gap-4">
+                    <span class="folio pt-1">{String(index + 1).padStart(2, '0')}</span>
+                    <div>
+                      <h3 class="font-medium text-ink">{f.pregunta}</h3>
+                      <p class="mt-2 leading-relaxed text-ink-2 text-pretty">{f.respuesta}</p>
                     </div>
-                  ))}
-                </dl>
-              </section>
-            )}
-            <section class="mt-14 border-t border-line pt-8" data-pagefind-ignore>
-              <h2 class="class-line">Fuentes consultadas</h2>
-              <ol class="mt-5 space-y-3 text-sm">
-                {d.referencias.map((r, i) => (
-                  <li class="grid grid-cols-[2rem_1fr] gap-3">
-                    <span class="folio">{String(i + 1).padStart(2, '0')}</span>
-                    <a href={r.url} class="link" rel="nofollow noopener" target="_blank">{r.titulo}</a>
                   </li>
                 ))}
               </ol>
             </section>
-            <InvitacionForo categoria={categoriaForo} class="mt-14 lg:hidden" />
-          </div>
-
-          <ArticleContextSidebar
-            headings={headings}
-            ruta={rutaSidebar}
-            grados={gradosSidebar}
-            kits={kitsSidebar}
-            tiendas={tiendasSidebar}
-            relacionados={relacionadosSidebar}
-            categoriaForo={categoriaForo}
-          />
-        </div>
-      </div>
-    </article>
-  ) : (
-  <article class="grid-page py-10">
-    <header class="grid gap-10 lg:grid-cols-12">
-      <div class="lg:col-span-7">
-        <p class="class-line">{categoria.nombre} · {fechaLarga(d.fecha)}{actualizada && ` · Actualizado el ${fechaLarga(actualizada)}`} · {d.lectura_min} min de lectura</p>
-        <h1 class="display mt-4 text-4xl md:text-5xl text-balance">{d.titulo}</h1>
-        <p class="mt-5 max-w-prose text-lg text-ink-2 text-pretty">{d.resumen}</p>
-        <MetadataRow class="mt-8" items={[{ etiqueta: 'Autoría', valor: d.autor }, { etiqueta: 'Universos', valor: d.universos.map((u) => nombreUniverso(u)).join(', ') }, { etiqueta: 'Referencias', valor: String(d.referencias.length) }]} />
-      </div>
-      <div class="lg:col-span-5"><Figura sizes="(min-width: 1024px) 42vw, 100vw" src={d.imagen} alt={d.imagen_alt} credito={d.imagen_credito} codigo={`ART-${articulo.id.toUpperCase().slice(0, 18)}`} prioridad ratio="aspect-[4/3]" /></div>
-    </header>
-    <div class="mt-12 grid gap-10 lg:grid-cols-12">
-      <div class="lg:col-span-7">
-        <div class="prose-ed"><Content /></div>
-        {d.faq.length > 0 && (
-          <section class="mt-12 border-t border-line pt-6">
-            <h2 class="display text-2xl">Preguntas frecuentes</h2>
-            <dl class="mt-5 space-y-5">
-              {d.faq.map((f) => (
-                <div>
-                  <dt class="font-medium text-ink">{f.pregunta}</dt>
-                  <dd class="mt-1 max-w-prose text-ink-2 text-pretty">{f.respuesta}</dd>
-                </div>
+          )}
+          <section class="mt-14 border-t border-line pt-8" data-pagefind-ignore>
+            <h2 class="class-line">Fuentes consultadas</h2>
+            <ol class="mt-5 space-y-3 text-sm">
+              {d.referencias.map((r, i) => (
+                <li class="grid grid-cols-[2rem_1fr] gap-3">
+                  <span class="folio">{String(i + 1).padStart(2, '0')}</span>
+                  <a href={r.url} class="link" rel="nofollow noopener" target="_blank">{r.titulo}</a>
+                </li>
               ))}
-            </dl>
+            </ol>
           </section>
-        )}
-        <section class="mt-12 border-t border-line pt-6" data-pagefind-ignore>
-          <h2 class="class-line">Referencias</h2>
-          <ol class="mt-3 space-y-1 text-sm">{d.referencias.map((r, i) => <li><span class="folio mr-2">{String(i + 1).padStart(2, '0')}</span><a href={r.url} class="link" rel="nofollow noopener" target="_blank">{r.titulo}</a></li>)}</ol>
-        </section>
-        <InvitacionForo categoria={categoriaForo} class="mt-12" />
+          <InvitacionForo categoria={categoriaForo} class="mt-14 lg:hidden" />
+        </div>
+
+        <ArticleContextSidebar
+          headings={headings}
+          ruta={rutaSidebar}
+          rutaTitulo={rutaTaller ? 'Taller de armado' : rutaPrincipiante ? 'Ruta para empezar' : 'Ruta de lectura'}
+          contexto={contextoSidebar}
+          recursos={recursosSidebar}
+          grados={gradosSidebar}
+          kits={kitsSidebar}
+          kitsTitulo={gradoActualData ? `Kits ${gradoActualData.data.nombre}` : 'Kits relacionados'}
+          tiendas={tiendasSidebar}
+          relacionados={relacionadosSidebar}
+          categoriaForo={categoriaForo}
+        />
       </div>
-      <aside class="space-y-10 lg:col-span-4 lg:col-start-9" data-pagefind-ignore>
-        <InvitacionForo categoria={categoriaForo} variante="tarjeta" class="hidden lg:block" />
-        <RelatedContent titulo="Series citadas" items={series.map((s) => ({ eyebrow: `${s.data.anio} · ${FORMATO[s.data.formato]}`, titulo: s.data.titulo, href: `/series/${s.id}/` }))} />
-        <RelatedContent titulo="Seguir leyendo" items={otros.map((o) => ({ eyebrow: CATEGORIAS[o.data.categoria].nombre, titulo: o.data.titulo, href: `/articulos/${o.id}/` }))} />
-      </aside>
     </div>
   </article>
-  )}
 </BaseLayout>

@@ -46,10 +46,15 @@ quién compra; es hacerlo sin sorpresas.
   pregunta si vienen puestas o sin usar.
 - **Piezas faltantes o rotas.** Pide que cuenten los runners si el kit sigue sin armar, o que muestren articulaciones
   específicas (hombros, caderas) si ya está armado.
+- **Procedencia del kit.** Contrasta caja, manual, plástico y vendedor con la guía para
+  [reconocer un Gunpla original](/articulos/como-saber-si-un-gunpla-es-original/); una foto aislada no demuestra
+  autenticidad.
 - **Caja y manual.** No cambian el desempeño del kit, pero sí su valor de reventa futuro si algún día decides
   venderlo tú.
 - **Precio de referencia.** Compara contra el precio de lista del kit nuevo (cuando siga en catálogo) antes de
-  aceptar un precio "de oportunidad" que en realidad es igual o más caro que uno nuevo.
+  aceptar un precio "de oportunidad" que en realidad es igual o más caro que uno nuevo. La guía sobre
+  [cuánto cuesta un Gunpla en México](/articulos/cuanto-cuesta-un-gunpla-en-mexico/) ayuda a separar el precio base
+  de importación, disponibilidad y estado.
 
 ### La pregunta que filtra al 90% de los problemas
 
@@ -66,7 +71,7 @@ confiable que existe en este tipo de transacción.
    [cómo fotografiar tu Gunpla](/articulos/como-fotografiar-tu-gunpla/)).
 5. **Precio y forma de entrega o envío**, claros desde el primer mensaje.
 
-#### Tabla de referencia rápida al describir el estado
+### Tabla de referencia rápida al describir el estado
 
 | Estado | Qué significa | Qué esperar de precio |
 |---|---|---|
@@ -75,7 +80,7 @@ confiable que existe en este tipo de transacción.
 | Armado, sin pintar | Colores de fábrica, sin modificaciones | Descuento moderado, según cuidado del armado |
 | Armado, con acabado | Panel lining, topcoat o pintura | Depende del trabajo invertido, no solo del kit base |
 
-##### Un caso particular: kits P-Bandai
+### Un caso particular: kits P-Bandai
 
 Al no tener reimpresión garantizada, un P-Bandai descontinuado puede venderse por encima de su precio original. Eso
 no es necesariamente un abuso: es oferta y demanda real en un catálogo que Bandai no vuelve a producir.

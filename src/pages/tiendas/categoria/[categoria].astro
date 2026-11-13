@@ -1,5 +1,5 @@
 ---
-import type { GetStaticPaths, InferGetStaticPropsType } from 'astro';
+import type { GetStaticPaths } from 'astro';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Breadcrumbs from '@components/Breadcrumbs.astro';
 import PageHeader from '@components/PageHeader.astro';
@@ -21,7 +21,6 @@ export const getStaticPaths = (async () => {
   }));
 }) satisfies GetStaticPaths;
 
-type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { categoria } = Astro.params;
 const { tiendas, ciudades } = Astro.props;
 const info = CATEGORIAS[categoria as CategoriaId];

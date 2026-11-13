@@ -12,6 +12,10 @@ export default defineConfig({
   // Servicio de imagen propio: conserva AVIF como salida cuando el original ya es AVIF.
   // Ver el porqué en src/lib/servicio-imagen.ts.
   image: {
+    // Aplica dimensiones y variantes responsivas también a las imágenes de Markdown.
+    // Así evitamos `srcset` vacíos y reservamos correctamente su espacio en el layout.
+    layout: 'constrained',
+    responsiveStyles: true,
     service: {
       entrypoint: './src/lib/servicio-imagen.ts',
       // La fotografía propia ya entra comprimida en AVIF. Recodificarla con la calidad alta

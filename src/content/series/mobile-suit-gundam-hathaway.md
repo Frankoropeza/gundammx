@@ -23,7 +23,7 @@ facciones:
 disponibilidad_mx: []
 codigo: SER-UC-0105
 fuentes:
-  - "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam_Hathaway%27s_Flash"
+  - "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam%3A_Hathaway%27s_Flash"
   - "https://en.gundam-official.com/news/lpqft8o0yl0pnrwsfj6klikz"
 estado_editorial: verificado
 actualizado: '2026-09-28'

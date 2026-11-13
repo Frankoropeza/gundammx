@@ -68,13 +68,13 @@ cuidado.
 4. Empieza donde quieras: sube tu primer armado al Hangar, presenta un anuncio en el mercado, o entra directo al
    foro a leer o preguntar.
 
-#### Qué esperar en esta etapa
+### Qué esperar en esta etapa
 
 La comunidad es reciente. Eso significa que quien entra ahora está entre los primeros en darle forma: los primeros
 hilos del foro, las primeras piezas del Hangar. Si te gusta la idea de una comunidad de Gundam en español hecha
 desde México, este es el momento de participar, no de llegar después a algo ya terminado.
 
-##### Cómo se relaciona con el portal
+### Cómo se relaciona con el portal
 
 Una duda frecuente: el portal ([gundam.mx](https://gundam.mx)) y la comunidad son dos cosas conectadas, no
 competidoras. El portal es el archivo editorial —series, universos, mobile suits, directorio de tiendas— y la

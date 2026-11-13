@@ -1,5 +1,6 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
 import { CATEGORIA_IDS } from './config/categorias';
 import { ESTADOS_SLUGS } from './lib/estados';
 
@@ -24,7 +25,7 @@ const verificacion = z.strictObject({
   estado: z.enum(['verificada', 'reportada', 'sin_verificar', 'cerrada']),
   fecha: fechaISO,
   metodo: z.enum(['sitio_web', 'visita', 'telefono', 'distribuidor', 'documento']),
-  fuentes: z.array(z.string().url()).min(1),
+  fuentes: z.array(z.url()).min(1),
   nivel_confianza: z.number().min(1).max(3),
   notas: z.string().optional(),
 });
@@ -54,7 +55,7 @@ const sucursal = z.strictObject({
   // Media coordenada no sirve para nada: el mapa desaparece sin avisar.
   if ((s.lat === undefined) !== (s.lng === undefined)) {
     ctx.addIssue({
-      code: z.ZodIssueCode.custom,
+      code: 'custom',
       path: [s.lat === undefined ? 'lat' : 'lng'],
       message: 'lat y lng van juntos o no van.',
     });
@@ -98,7 +99,7 @@ const tiendas = defineCollection({
      */
     evidencias: z.array(z.strictObject({
       afirmacion: z.string().min(12).max(200),
-      url: z.string().url(),
+      url: z.url(),
       fecha: fechaISO,
       /** Dónde exactamente dentro de la fuente: sección, menú, encabezado. Obligatorio: una URL sola no dice qué parte sostiene el dato. */
       cita: z.string().min(3).max(160),
@@ -132,20 +133,20 @@ const tiendas = defineCollection({
 
     sucursales: z.array(sucursal).default([]),
 
-    web: z.string().url().optional(),
+    web: z.url().optional(),
     email: z.string().optional(),
     redes: z.strictObject({
-      instagram: z.string().url().optional(),
-      facebook: z.string().url().optional(),
-      tiktok: z.string().url().optional(),
-      youtube: z.string().url().optional(),
-      x: z.string().url().optional(),
-      discord: z.string().url().optional(),
+      instagram: z.url().optional(),
+      facebook: z.url().optional(),
+      tiktok: z.url().optional(),
+      youtube: z.url().optional(),
+      x: z.url().optional(),
+      discord: z.url().optional(),
     }).default({}),
     marketplaces: z.strictObject({
-      mercadolibre: z.string().url().optional(),
-      amazon: z.string().url().optional(),
-      mercadoshops: z.string().url().optional(),
+      mercadolibre: z.url().optional(),
+      amazon: z.url().optional(),
+      mercadoshops: z.url().optional(),
     }).default({}),
 
     // Oferta Gunpla: el corazon del directorio
@@ -188,7 +189,7 @@ const tiendas = defineCollection({
     /* Coherencia entre campos. Una ficha incoherente no es un aviso: es un dato
        que afirma dos cosas distintas, y eso rompe la trazabilidad. */
     const error = (path: string, message: string) =>
-      ctx.addIssue({ code: z.ZodIssueCode.custom, path: [path], message });
+      ctx.addIssue({ code: 'custom', path: [path], message });
 
     /* Desde la versión 2 del estándar, la ficha se audita por afirmación. */
     if (d.esquema_version >= 2) {
@@ -238,7 +239,7 @@ const kits = defineCollection({
       monto: z.number(),
       tienda: z.string(),
       fecha: z.string(),
-      fuente: z.string().url(),
+      fuente: z.url(),
     })).default([]),
     dificultad: z.enum(['principiante', 'intermedio', 'avanzado']).optional(),
     disponible_en: z.array(z.string()).default([]),
@@ -260,7 +261,7 @@ const noticias = defineCollection({
     categoria: z.enum(['lanzamientos', 'p-bandai', 'eventos', 'anime', 'precios', 'directorio']),
     // Regla editorial: ninguna nota sobre terceros se publica sin fuente enlazada
     fuente_nombre: z.string().optional(),
-    fuente_url: z.string().url().refine((url) => new URL(url).pathname !== '/', {
+    fuente_url: z.url().refine((url) => new URL(url).pathname !== '/', {
       message: 'fuente_url debe apuntar a la nota exacta, no a la portada del sitio',
     }).optional(),
     autor: z.string().default('Redacción GUNDAMMX'),
@@ -271,7 +272,7 @@ const noticias = defineCollection({
   }).superRefine((d, ctx) => {
     if (d.categoria !== 'directorio' && (!d.fuente_url || !d.fuente_nombre)) {
       ctx.addIssue({
-        code: z.ZodIssueCode.custom,
+        code: 'custom',
         message: 'Toda nota sobre terceros exige fuente_nombre y fuente_url. Solo los avisos propios (categoria: directorio) están exentos.',
       });
     }
@@ -290,7 +291,7 @@ const eventos = defineCollection({
     ciudad: z.string(),
     estado: z.string(),
     organizador: z.string().optional(),
-    url_oficial: z.string().url().optional(),
+    url_oficial: z.url().optional(),
     gunpla_confirmado: z.boolean().default(false),
     recurrente: z.boolean().default(false),
     verificacion,
@@ -307,7 +308,7 @@ const servicios = defineCollection({
     ])),
     ciudad: z.string(),
     estado: z.string(),
-    web: z.string().url().optional(),
+    web: z.url().optional(),
     contacto: z.string().optional(),
     marcas: z.array(z.string()).default([]),
     verificacion,
@@ -323,7 +324,7 @@ const comunidad = defineCollection({
     alcance: z.enum(['nacional', 'estatal', 'local']),
     ciudad: z.string().optional(),
     estado: z.string().optional(),
-    url: z.string().url(),
+    url: z.url(),
     verificacion,
   }),
 });
@@ -340,7 +341,7 @@ const UNIVERSOS = ['uc', 'ac', 'ce', 'ad', 'pd', 'as', 'cc'] as const;
 
 const base = {
   codigo: z.string(),                       // código de archivo, p. ej. "SER-UC-0079"
-  fuentes: z.array(z.string().url()).min(1),
+  fuentes: z.array(z.url()).min(1),
   estado_editorial: z.enum(['verificado', 'borrador']).default('verificado'),
   actualizado: z.string(),
   seo: z.object({ titulo: z.string().optional(), descripcion: z.string().optional() }).optional(),
@@ -484,7 +485,7 @@ const articles = defineCollection({
     imagen: image().optional(),
     imagen_alt: z.string().optional(),
     imagen_credito: z.string().optional(),   // clave en src/config/creditos-imagenes.ts
-    referencias: z.array(z.object({ titulo: z.string(), url: z.string().url() })).min(1),
+    referencias: z.array(z.object({ titulo: z.string(), url: z.url() })).min(1),
 
     // --- SEO autorable. Si se omite, la pagina cae al derivado de titulo/resumen. ---
     seo: z.object({

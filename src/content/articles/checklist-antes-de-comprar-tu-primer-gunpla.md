@@ -68,7 +68,7 @@ de las que la persona realmente tenía disponibles esa semana.
 - Nada más es obligatorio para un EG o HG de caja. Pegamento, pinturas y pinceles son para pasos posteriores, no
   para el primer armado.
 
-#### Herramientas que puedes posponer sin problema
+### Herramientas que puedes posponer sin problema
 
 Panel liner, topcoat, pinzas de precisión y base para exhibición mejoran el resultado, pero ninguna es necesaria
 para terminar tu primer kit y sentir que quedó bien.
@@ -85,7 +85,7 @@ Si te gusta una serie en particular, elige un kit de esa serie: la motivación d
 sostiene más el interés que un kit elegido solo por precio. Si no tienes preferencia, cualquier HG de la línea
 principal de [Mobile Suit Gundam](/series/mobile-suit-gundam/) es una entrada segura.
 
-##### Un atajo si de plano no sabes por dónde empezar
+### Un atajo si de plano no sabes por dónde empezar
 
 Revisa [qué es un Gunpla](/articulos/que-es-un-gunpla/) y [los grados de Gunpla explicados](/articulos/grados-de-gunpla/)
 antes de decidir: quince minutos de lectura ahorran una compra de la que te arrepientas.

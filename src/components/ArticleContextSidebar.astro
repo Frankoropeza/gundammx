@@ -7,14 +7,30 @@ interface Enlace { titulo: string; href: string; meta?: string; actual?: boolean
 interface Props {
   headings: { slug: string; text: string; depth: number }[];
   ruta: Enlace[];
+  rutaTitulo?: string;
+  contexto?: Enlace[];
+  recursos?: Enlace[];
   grados: Enlace[];
   kits: Enlace[];
+  kitsTitulo?: string;
   tiendas: Enlace[];
   relacionados: Enlace[];
   categoriaForo: CategoriaForo;
 }
 
-const { headings, ruta, grados, kits, tiendas, relacionados, categoriaForo } = Astro.props;
+const {
+  headings,
+  ruta,
+  rutaTitulo = 'Ruta de lectura',
+  contexto = [],
+  recursos = [],
+  grados,
+  kits,
+  kitsTitulo = 'Kits relacionados',
+  tiendas,
+  relacionados,
+  categoriaForo,
+} = Astro.props;
 ---
 
 <aside class="lg:col-span-4" data-pagefind-ignore>
@@ -23,7 +39,7 @@ const { headings, ruta, grados, kits, tiendas, relacionados, categoriaForo } = A
 
     {ruta.length > 0 && (
       <section class="border-t border-line pt-6" aria-labelledby="ruta-aprendizaje">
-        <h2 id="ruta-aprendizaje" class="class-line">Ruta para empezar</h2>
+        <h2 id="ruta-aprendizaje" class="class-line">{rutaTitulo}</h2>
         <ol class="mt-4 grid gap-px bg-line">
           {ruta.map((item, index) => (
             <li class:list={['relative bg-surface p-4', item.actual && 'border-l-2 border-brand']}>
@@ -32,6 +48,34 @@ const { headings, ruta, grados, kits, tiendas, relacionados, categoriaForo } = A
             </li>
           ))}
         </ol>
+      </section>
+    )}
+
+    {contexto.length > 0 && (
+      <section class="border-t border-line pt-6" aria-labelledby="archivo-relacionado">
+        <h2 id="archivo-relacionado" class="class-line">Archivo relacionado</h2>
+        <ul class="mt-4 divide-y divide-line border-y border-line">
+          {contexto.map((item) => (
+            <li class="relative py-4">
+              <a href={item.href} class="block font-medium leading-snug after:absolute after:inset-0 hover:text-accent">{item.titulo}</a>
+              {item.meta && <p class="mt-1 rotulo text-ink-3">{item.meta}</p>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {recursos.length > 0 && (
+      <section class="border-t border-line pt-6" aria-labelledby="explorar-archivo">
+        <h2 id="explorar-archivo" class="class-line">Explorar el archivo</h2>
+        <ul class="mt-4 grid grid-cols-2 gap-px bg-line">
+          {recursos.map((item) => (
+            <li class="relative min-h-24 bg-surface p-3">
+              <a href={item.href} class="block font-medium leading-snug after:absolute after:inset-0 hover:text-accent">{item.titulo}</a>
+              {item.meta && <p class="mt-2 rotulo text-ink-3">{item.meta}</p>}
+            </li>
+          ))}
+        </ul>
       </section>
     )}
 
@@ -52,8 +96,8 @@ const { headings, ruta, grados, kits, tiendas, relacionados, categoriaForo } = A
     )}
 
     {kits.length > 0 && (
-      <section class="border-t border-line pt-6" aria-labelledby="kits-entry-grade">
-        <h2 id="kits-entry-grade" class="class-line">Kits Entry Grade</h2>
+      <section class="border-t border-line pt-6" aria-labelledby="kits-relacionados">
+        <h2 id="kits-relacionados" class="class-line">{kitsTitulo}</h2>
         <ul class="mt-4 divide-y divide-line border-y border-line">
           {kits.map((item) => (
             <li class="relative py-4">

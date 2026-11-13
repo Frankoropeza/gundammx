@@ -1,5 +1,6 @@
 import { SITE } from '@config/site';
 import { nombreEstado } from '@lib/estados';
+import { crearSchemaArticulo } from '@lib/seo-articulo';
 
 type Base = { site: URL | undefined; url: string };
 
@@ -15,11 +16,13 @@ export function schemaSitio(b: Base) {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
+    '@id': abs(b.site, '/#website'),
     name: SITE.nombre,
     alternateName: SITE.nombreLargo,
     url: b.site?.toString(),
     description: SITE.descripcion,
     inLanguage: SITE.locale,
+    publisher: { '@id': abs(b.site, '/#organization') },
   };
 }
 
@@ -39,6 +42,7 @@ export function schemaOrganizacion(b: Base) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': abs(b.site, '/#organization'),
     name: SITE.nombre,
     url: b.site?.toString(),
     description: SITE.descripcion,
@@ -258,29 +262,7 @@ export function schemaNoticia(
   };
 }
 
-export function schemaArticulo(
-  b: Base,
-  a: { titulo: string; descripcion: string; fecha: Date; actualizada?: Date; autor?: string; imagen?: string },
-) {
-  const actualizada = a.actualizada && !Number.isNaN(a.actualizada.getTime()) ? a.actualizada : a.fecha;
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
-    headline: a.titulo,
-    description: a.descripcion,
-    datePublished: a.fecha.toISOString(),
-    dateModified: actualizada.toISOString(),
-    author: { '@type': a.autor && !a.autor.startsWith('Redacción') ? 'Person' : 'Organization', name: a.autor ?? SITE.nombre },
-    publisher: {
-      '@type': 'Organization',
-      name: SITE.nombre,
-      logo: { '@type': 'ImageObject', url: abs(b.site, '/og/logo.png') },
-    },
-    image: abs(b.site, a.imagen ?? '/og/articulos.png'),
-    mainEntityOfPage: abs(b.site, b.url),
-    inLanguage: SITE.locale,
-  };
-}
+export const schemaArticulo = crearSchemaArticulo;
 
 export function schemaEvento(
   _b: Base,

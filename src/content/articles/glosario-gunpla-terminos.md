@@ -68,7 +68,7 @@ o hacer panel lining. Un HG 1/144 se arma en un par de horas; un PG 1/60 puede t
   sticker se despega y pega directo.
 - **Foil sticker:** stickers metalizados para simular partes cromadas, típicos en cámaras y sensores.
 
-#### Diferencia entre decal de agua y decal seco
+### Diferencia entre decal de agua y decal seco
 
 El decal de agua se remoja unos segundos y se desliza con un pincel; el decal seco (o de fricción) se frota
 directamente sobre la pieza. Ninguno es "mejor": el de agua se adapta mejor a superficies curvas.
@@ -82,7 +82,7 @@ directamente sobre la pieza. Ninguno es "mejor": el de agua se adapta mejor a su
 - **Kitbash:** combinar piezas de distintos kits para crear una figura o mobile suit que no existe de fábrica.
 - **Custom paint:** pintar el kit en vez de dejarlo en los colores de fábrica del plástico moldeado.
 
-##### Un atajo para principiantes
+### Un atajo para principiantes
 
 Si solo vas a aprender una técnica antes de tu primer armado, que sea panel lining: es la que más cambia el
 resultado visual con menos riesgo de arruinar una pieza.

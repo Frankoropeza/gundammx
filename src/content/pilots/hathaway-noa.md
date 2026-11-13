@@ -13,7 +13,7 @@ rol: Protagonista
 resumen: "Hijo del capitán Bright Noa y veterano piloto de la era de Char's Counterattack. Doce años después de la Segunda Guerra de Neo Zeon, lidera en secreto el grupo terrorista Mafty bajo el alias Mafty Navue Erin, enfrentando a una Federación Terrestre que considera corrupta a los mandos de su Xi Gundam."
 codigo: PIL-UC-HATHAWAY-NOA
 fuentes:
-  - "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam_Hathaway%27s_Flash"
+  - "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam%3A_Hathaway%27s_Flash"
 estado_editorial: verificado
 actualizado: '2026-09-18'
 imagen: ../../assets/gen-per-hathaway-noa.jpg

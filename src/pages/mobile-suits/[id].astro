@@ -1,6 +1,6 @@
 ---
 import type { GetStaticPaths, InferGetStaticPropsType } from 'astro';
-import { getCollection, getEntry, render } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Breadcrumbs from '@components/Breadcrumbs.astro';
 import Figura from '@components/Figura.astro';
@@ -12,15 +12,21 @@ import { fechaLarga } from '@lib/precio';
 import { componerTitulo, schemaFicha, schemaMigaDePan, descripcionFicha } from '@lib/seo';
 
 export const getStaticPaths = (async () => {
-  const ms = await getCollection('mobile-suits');
-  const kits = await getCollection('kits');
+  const [ms, kits, facciones, series] = await Promise.all([
+    getCollection('mobile-suits'),
+    getCollection('kits'),
+    getCollection('factions'),
+    getCollection('series'),
+  ]);
+  const faccionesPorId = new Map(facciones.map((faccion) => [faccion.id, faccion]));
+  const seriesPorId = new Map(series.map((serie) => [serie.id, serie]));
   return Promise.all(ms.map(async (m) => ({
     params: { id: m.id },
     props: {
       ms: m,
-      faccion: await getEntry('factions', m.data.faccion),
+      faccion: faccionesPorId.get(m.data.faccion),
       pilotos: await entradasPorIds('pilots', m.data.pilotos),
-      serie: await getEntry('series', m.data.primera_aparicion),
+      serie: seriesPorId.get(m.data.primera_aparicion),
       relacionados: await entradasPorIds('mobile-suits', m.data.relacionados),
       kits: kits.filter((k) => m.data.kits.includes(k.id)),
     },
@@ -31,6 +37,9 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { ms, faccion, pilotos, serie, relacionados, kits } = Astro.props;
 const d = ms.data;
 const { Content } = await render(ms);
+const primeraAparicion = serie?.data.titulo
+  ?? d.especificaciones.find(({ etiqueta }) => etiqueta === 'Primera aparición')?.valor
+  ?? d.primera_aparicion;
 const base = { site: Astro.site, url: Astro.url.pathname };
 const migas = [{ nombre: 'Mobile Suits', href: '/mobile-suits/' }, { nombre: `${d.designacion} ${d.nombre}`, href: `/mobile-suits/${ms.id}/` }];
 const schemas = [schemaMigaDePan(base, migas), schemaFicha(base, { nombre: `${d.designacion} ${d.nombre}`, descripcion: d.resumen, fecha: d.actualizado })];
@@ -53,7 +62,7 @@ const schemas = [schemaMigaDePan(base, migas), schemaFicha(base, { nombre: `${d.
           { etiqueta: 'Universo', valor: nombreUniverso(d.universo), href: `/universos/${d.universo}/` },
           { etiqueta: 'Facción', valor: faccion?.data.nombre ?? d.faccion, href: faccion ? `/facciones/${faccion.id}/` : undefined },
           { etiqueta: 'Piloto', valor: pilotos.map((p) => p.data.nombre).join(', '), href: pilotos[0] ? `/personajes/${pilotos[0].id}/` : undefined },
-          { etiqueta: 'Primera aparición', valor: serie?.data.titulo ?? '', href: serie ? `/series/${serie.id}/` : undefined },
+          { etiqueta: 'Primera aparición', valor: primeraAparicion, href: serie ? `/series/${serie.id}/` : undefined },
           { etiqueta: 'Fabricante', valor: d.fabricante ?? '' },
           { etiqueta: 'Tipo', valor: d.tipo ?? '' },
         ]} />

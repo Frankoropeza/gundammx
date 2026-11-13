@@ -19,7 +19,77 @@ export interface CreditoImagen {
   tipo?: 'banco' | 'ia' | 'propia';
 }
 
+const creditoGuiaArmado = (alt: string): CreditoImagen => ({
+  titulo: 'Imagen ilustrativa generada para una guía de armado de GUNDAMMX',
+  autor: 'GUNDAMMX',
+  licencia: 'Generada con IA',
+  licenciaUrl: '/creditos/#imagenes-generadas',
+  fuente: '/creditos/#imagenes-generadas',
+  alt,
+  tipo: 'ia',
+});
+
 export const CREDITOS: Record<string, CreditoImagen> = {
+  'guia-como-armar-tu-primer-gunpla': creditoGuiaArmado(
+    'Mesa de trabajo con herramientas y piezas plásticas genéricas para un primer armado.',
+  ),
+  'guia-herramientas-para-armar-gunpla': creditoGuiaArmado(
+    'Herramientas genéricas de corte, lijado y precisión ordenadas sobre un tapete.',
+  ),
+  'guia-como-leer-manual-gunpla-y-organizar-runners': creditoGuiaArmado(
+    'Manual ilustrativo genérico, marcos de plástico y bandejas organizadas por etapa.',
+  ),
+  'guia-como-cortar-piezas-y-eliminar-nub-marks': creditoGuiaArmado(
+    'Pinzas de precisión, marco plástico y pieza genérica con un punto de inyección.',
+  ),
+  'guia-como-lijar-y-pulir-gunpla': creditoGuiaArmado(
+    'Piezas plásticas genéricas junto a abrasivos y paños de pulido.',
+  ),
+  'guia-test-fit-y-desmontaje-de-gunpla': creditoGuiaArmado(
+    'Módulo plástico genérico presentado en seco con herramienta de separación.',
+  ),
+  'guia-panel-lining-topcoat-acabados': creditoGuiaArmado(
+    'Placas plásticas genéricas que comparan líneas, detalles y distintos acabados.',
+  ),
+  'guia-panel-lining-gunpla': creditoGuiaArmado(
+    'Placas de prueba con líneas de panel limpias y material de aplicación.',
+  ),
+  'guia-calcomanias-gunpla-stickers-waterslides': creditoGuiaArmado(
+    'Estación genérica para aplicar calcomanías al agua sobre placas pintadas.',
+  ),
+  'guia-como-aplicar-top-coat-gunpla': creditoGuiaArmado(
+    'Muestras plásticas con acabados mate, satinado y brillante en cabina.',
+  ),
+  'guia-como-eliminar-lineas-de-union-gunpla': creditoGuiaArmado(
+    'Carcasa plástica genérica con una línea de unión y herramientas de acabado.',
+  ),
+  'guia-pintar-detalles-gunpla-pincel-marcadores': creditoGuiaArmado(
+    'Placas plásticas genéricas con pequeños detalles pintados a pincel y marcador.',
+  ),
+  'guia-como-enmascarar-gunpla': creditoGuiaArmado(
+    'Cinta de precisión delimitando líneas rectas y curvas sobre una placa genérica.',
+  ),
+  'guia-como-reparar-piezas-y-articulaciones-gunpla': creditoGuiaArmado(
+    'Pieza plástica rota preparada para recibir un refuerzo metálico interno.',
+  ),
+  'guia-imprimacion-para-gunpla': creditoGuiaArmado(
+    'Muestras genéricas con imprimación gris, blanca, negra y rosa en cabina.',
+  ),
+  'guia-como-pintar-un-gunpla-a-mano': creditoGuiaArmado(
+    'Estación de pintura a mano con pinceles y placas plásticas imprimadas.',
+  ),
+  'guia-como-pintar-gunpla-con-aerosol': creditoGuiaArmado(
+    'Piezas plásticas genéricas pintadas con aerosol dentro de una cabina.',
+  ),
+  'guia-aerografia-para-gunpla': creditoGuiaArmado(
+    'Aerógrafo, compresor y muestras de pintura dentro de una cabina de extracción.',
+  ),
+  'guia-scribing-lineas-de-panel-gunpla': creditoGuiaArmado(
+    'Placa plástica genérica con cinta guía, cincel y plantillas de grabado.',
+  ),
+  'guia-weathering-y-dano-de-batalla-gunpla': creditoGuiaArmado(
+    'Placas plásticas genéricas con desgaste, polvo, escurridos y desconchones.',
+  ),
   'gen-grado-entry-grade': {
     titulo: 'Imagen ilustrativa generada para GUNDAMMX',
     autor: 'GUNDAMMX',
@@ -648,7 +718,7 @@ export const CREDITOS: Record<string, CreditoImagen> = {
     autor: 'animaster',
     licencia: 'CC BY 2.0',
     licenciaUrl: 'https://creativecommons.org/licenses/by/2.0/',
-    fuente: 'https://www.flickr.com/photos/19043905@N06/3037571181',
+    fuente: 'https://www.flickr.com/photos/19043905@N06/',
     alt: 'Diorama con dos model kits en una escena de combate sobre ruinas.',
   },
   'hub-series': {
@@ -664,7 +734,7 @@ export const CREDITOS: Record<string, CreditoImagen> = {
     autor: 'animaster',
     licencia: 'CC BY 2.0',
     licenciaUrl: 'https://creativecommons.org/licenses/by/2.0/',
-    fuente: 'https://www.flickr.com/photos/19043905@N06/3045931836',
+    fuente: 'https://web.archive.org/web/20190121193238/https://www.flickr.com/photos/19043905@N06/3045931836/',
     alt: 'Interior de una tienda de hobby con vitrinas de model kits.',
   },
   'hub-universos': {
@@ -672,7 +742,7 @@ export const CREDITOS: Record<string, CreditoImagen> = {
     autor: 'Marco Hazard',
     licencia: 'CC BY-SA 2.0',
     licenciaUrl: 'https://creativecommons.org/licenses/by-sa/2.0/',
-    fuente: 'https://www.flickr.com/photos/42405591@N02/20817729638',
+    fuente: 'https://www.flickr.com/photos/42405591@N02/',
     alt: 'Estatua a escala real del RX-0 Unicorn Gundam instalada en la vía pública.',
   },
   'ms-exia': {
@@ -680,7 +750,7 @@ export const CREDITOS: Record<string, CreditoImagen> = {
     autor: 'fotowesley',
     licencia: 'CC BY 2.0',
     licenciaUrl: 'https://creativecommons.org/licenses/by/2.0/',
-    fuente: 'https://www.flickr.com/photos/48923585@N06/14238127994',
+    fuente: 'https://web.archive.org/web/20190131165000/https://www.flickr.com/photos/48923585@N06/14238127994/',
     alt: 'Model kit Real Grade del GN-001 Gundam Exia.',
   },
   'ms-nu': {
@@ -728,7 +798,7 @@ export const CREDITOS: Record<string, CreditoImagen> = {
     autor: "Marco Hazard",
     licencia: "CC BY-SA 2.0",
     licenciaUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
-    fuente: "https://www.flickr.com/photos/42405591@N02/24796491135",
+    fuente: "https://www.flickr.com/photos/42405591@N02/",
     alt: "Model kit HG del Gundam Barbatos.",
   },
   'cc-ms-asw-g-08-gundam-barbatos-lupus-rex': {
@@ -736,7 +806,7 @@ export const CREDITOS: Record<string, CreditoImagen> = {
     autor: "Marco Hazard",
     licencia: "CC BY-SA 2.0",
     licenciaUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
-    fuente: "https://www.flickr.com/photos/42405591@N02/24702995701",
+    fuente: "https://www.flickr.com/photos/42405591@N02/",
     alt: "Model kit del Gundam Barbatos, la unidad que evoluciona hasta el Lupus Rex.",
   },
   'cc-ms-f91-gundam-f91': {
@@ -920,7 +990,7 @@ export const CREDITOS: Record<string, CreditoImagen> = {
     autor: "Marco Hazard",
     licencia: "CC BY-SA 2.0",
     licenciaUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
-    fuente: "https://www.flickr.com/photos/42405591@N02/24702995701",
+    fuente: "https://www.flickr.com/photos/42405591@N02/",
     alt: "Model kit del Gundam Barbatos, protagonista de Iron-Blooded Orphans.",
   },
   'cc-ser-mobile-suit-gundam-hathaway': {
@@ -1064,7 +1134,7 @@ export const CREDITOS: Record<string, CreditoImagen> = {
     autor: "Marco Hazard",
     licencia: "CC BY-SA 2.0",
     licenciaUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
-    fuente: "https://www.flickr.com/photos/42405591@N02/24796490285",
+    fuente: "https://www.flickr.com/photos/42405591@N02/",
     alt: "Model kit del Gundam Barbatos, la unidad de Mikazuki Augus.",
   },
   'cc-per-seabook-arno': {
@@ -1080,7 +1150,7 @@ export const CREDITOS: Record<string, CreditoImagen> = {
     autor: "fotowesley",
     licencia: "CC BY 2.0",
     licenciaUrl: "https://creativecommons.org/licenses/by/2.0/",
-    fuente: "https://www.flickr.com/photos/48923585@N06/14051800300",
+    fuente: "https://www.flickr.com/photos/48923585@N06/",
     alt: "Model kit del Gundam Exia, la unidad de Setsuna F. Seiei.",
   },
   'cc-per-shinn-asuka': {

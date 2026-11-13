@@ -1,5 +1,5 @@
 ---
-titulo: "RG XARX-ZERO, el nuevo anime de Gundam, llega en abril de 2027"
+titulo: 'RG XARX-ZERO: nuevo anime Gundam llega en abril de 2027'
 descripcion: Mobile Suit Gundam RG XARX-ZERO, serie de Kenji Kamiyama en SOLA ANIMATION, se estrena en abril de 2027 en Norteamérica y Japón y comparte universo con Gundam Rogue Orbit.
 fecha: 2026-09-18
 categoria: anime

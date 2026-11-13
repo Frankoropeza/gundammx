@@ -1,5 +1,7 @@
 ---
 import { SITE } from '@config/site';
+import { serializarJsonLd } from '@lib/seo-articulo';
+import { completarDescripcionSeo, tituloConMarca } from '@lib/seo-meta';
 
 interface Props {
   titulo: string;
@@ -7,18 +9,33 @@ interface Props {
   tipo?: 'website' | 'article';
   noindex?: boolean;
   schemas?: unknown[];
+  imagen?: string;
+  imagenAlt?: string;
+  fechaPublicacion?: Date | string;
+  fechaModificacion?: Date | string;
+  seccion?: string;
+  etiquetas?: string[];
 }
 
-const { titulo, descripcion, tipo = 'website', noindex = false, schemas = [] } = Astro.props;
+const {
+  titulo,
+  descripcion,
+  tipo = 'website',
+  noindex = false,
+  schemas = [],
+  imagen,
+  imagenAlt,
+  fechaPublicacion,
+  fechaModificacion,
+  seccion,
+  etiquetas = [],
+} = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
-/* La marca solo se añade si cabe: por encima de 65 caracteres Google trunca el título
+/* La marca solo se añade si cabe: por encima de 60 caracteres Google trunca el título
    y lo que se corta es precisamente la marca, que ya se muestra aparte como nombre del sitio. */
-const MAX_TITULO = 65;
-const conMarca = `${titulo} | ${SITE.nombre}`;
-const tituloCompleto = titulo === SITE.nombre || /\|\s*gundam\s*mx\s*$/i.test(titulo) || conMarca.length > MAX_TITULO
-  ? titulo
-  : conMarca;
+const tituloCompleto = tituloConMarca(titulo, SITE.nombre);
+const descripcionCompleta = completarDescripcionSeo(descripcion, SITE.nombre);
 
 /** Imagen social por sección. Activos propios; nunca arte de terceros. */
 const OG_SECCION: [string, string][] = [
@@ -43,30 +60,41 @@ const OG_SECCION: [string, string][] = [
 ];
 const ruta = Astro.url.pathname;
 const slugOg = OG_SECCION.find(([prefijo]) => ruta.startsWith(prefijo))?.[1] ?? 'default';
-const ogImagen = new URL(`/og/${slugOg}.png`, Astro.site).toString();
+const ogImagen = new URL(imagen ?? `/og/${slugOg}.png`, Astro.site).toString();
+const ogImagenAlt = imagenAlt ?? tituloCompleto;
+const fechaIso = (fecha?: Date | string) => fecha
+  ? (fecha instanceof Date ? fecha : new Date(fecha)).toISOString()
+  : undefined;
+const publicadaIso = fechaIso(fechaPublicacion);
+const modificadaIso = fechaIso(fechaModificacion ?? fechaPublicacion);
 ---
 
 <title>{tituloCompleto}</title>
-<meta name="description" content={descripcion} />
+<meta name="description" content={descripcionCompleta} />
 <link rel="canonical" href={canonical} />
 <meta name="ahrefs-site-verification" content={SITE.ahrefs.verificacion} />
-{noindex && <meta name="robots" content="noindex,follow" />}
+<meta name="robots" content={noindex ? 'noindex,follow' : 'max-image-preview:large'} />
 
 <meta property="og:type" content={tipo} />
 <meta property="og:url" content={canonical} />
 <meta property="og:title" content={tituloCompleto} />
-<meta property="og:description" content={descripcion} />
+<meta property="og:description" content={descripcionCompleta} />
 <meta property="og:locale" content="es_MX" />
 <meta property="og:site_name" content={SITE.nombre} />
 <meta property="og:image" content={ogImagen} />
 <meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content={tituloCompleto} />
+<meta property="og:image:height" content={imagen ? '675' : '630'} />
+<meta property="og:image:alt" content={ogImagenAlt} />
+{tipo === 'article' && publicadaIso && <meta property="article:published_time" content={publicadaIso} />}
+{tipo === 'article' && modificadaIso && <meta property="article:modified_time" content={modificadaIso} />}
+{tipo === 'article' && seccion && <meta property="article:section" content={seccion} />}
+{tipo === 'article' && etiquetas.map((etiqueta) => <meta property="article:tag" content={etiqueta} />)}
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content={ogImagen} />
+<meta name="twitter:image:alt" content={ogImagenAlt} />
 <meta name="twitter:title" content={tituloCompleto} />
-<meta name="twitter:description" content={descripcion} />
+<meta name="twitter:description" content={descripcionCompleta} />
 
-{schemas.map((s) => <script is:inline type="application/ld+json" set:html={JSON.stringify(s)} />)}
+{schemas.map((s) => <script is:inline type="application/ld+json" set:html={serializarJsonLd(s)} />)}
 
 <script is:inline src="https://analytics.ahrefs.com/analytics.js" data-key={SITE.ahrefs.analyticsKey} async></script>

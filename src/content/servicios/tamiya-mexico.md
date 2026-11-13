@@ -4,7 +4,7 @@ descripcion: Punto de venta de pinturas, herramienta y kits Tamiya en la Ciudad 
 tipo: [pinturas, herramientas]
 ciudad: Ciudad de México
 estado: cdmx
-web: http://www.tamiyamexico.com.mx/
+web: https://www.tamiyamexico.com.mx/
 marcas: [Tamiya, Vallejo, Mission Models]
 verificacion:
   estado: sin_verificar
@@ -12,7 +12,7 @@ verificacion:
   metodo: sitio_web
   nivel_confianza: 2
   fuentes:
-    - http://www.tamiyamexico.com.mx/
+    - https://www.tamiyamexico.com.mx/
   notas: El sitio no declara su estatus como distribuidor oficial; lo listamos como punto de venta verificado, sin afirmar representación.
 ---
 Referencia habitual para herramienta de corte y pinturas Tamiya en la capital.

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "grado-entry-grade",
+    "destino": "src/assets/grado-entry-grade.jpg",
+    "coleccion": "gunpla",
+    "uso": "Ficha de grado Entry Grade",
+    "prioridad": 1,
+    "aspecto": "3:2",
+    "familia": "grados",
+    "prompt": "Fotografía editorial de estudio, un solo marco de plástico gris claro con pocas piezas grandes y separadas, sin cortar, apoyado sobre una superficie mate. Luz dura lateral con sombra definida, fondo liso color hueso (#F2EFE9), composición horizontal, encuadre cenital ligeramente inclinado, profundidad de campo media, textura de plástico y metal visible, estética de precisión industrial japonesa, limpia y sobria. SIN texto, SIN letras, SIN logotipos, SIN marcas, SIN personajes, SIN robots, SIN figuras humanoides, SIN cajas de producto, SIN watermark.",
+    "estado": "pendiente"
+  },
+  {
+    "id": "grado-high-grade",
+    "destino": "src/assets/grado-high-grade.jpg",
+    "coleccion": "gunpla",
+    "uso": "Ficha de grado High Grade",
+    "prioridad": 1,
+    "aspecto": "3:2",
+    "familia": "grados",
+    "prompt": "Fotografía editorial de estudio, dos marcos de plástico gris y azul con piezas pequeñas ordenadas en retícula, junto a una pinza de corte metálica. Luz dura lateral con sombra definida, fondo liso color hueso (#F2EFE9), composición horizontal, encuadre cenital ligeramente inclinado, profundidad de campo media, textura de plástico y metal visible, estética de precisión industrial japonesa, limpia y sobria. SIN texto, SIN letras, SIN logotipos, SIN marcas, SIN personajes, SIN robots, SIN figuras humanoides, SIN cajas de producto, SIN watermark.",
+    "estado": "pendiente"
+  },
+  {
+    "id": "grado-real-grade",
+    "destino": "src/assets/grado-real-grade.jpg",
+    "coleccion": "gunpla",
+    "uso": "Ficha de grado Real Grade",
+    "prioridad": 2,
+    "aspecto": "3:2",
+    "familia": "grados",
+    "prompt": "Fotografía editorial de estudio, marcos de plástico multicolor con piezas diminutas y muy densas, detalle mecánico abstracto, con lupa de precisión al lado. Luz dura lateral con sombra definida, fondo liso color hueso (#F2EFE9), composición horizontal, encuadre cenital ligeramente inclinado, profundidad de campo media, textura de plástico y metal visible, estética de precisión industrial japonesa, limpia y sobria. SIN texto, SIN letras, SIN logotipos, SIN marcas, SIN personajes, SIN robots, SIN figuras humanoides, SIN cajas de producto, SIN watermark.",
+    "estado": "pendiente"
+  },
+  {
+    "id": "grado-master-grade",
+    "destino": "src/assets/grado-master-grade.jpg",
+    "coleccion": "gunpla",
+    "uso": "Ficha de grado Master Grade",
+    "prioridad": 2,
+    "aspecto": "3:2",
+    "familia": "grados",
+    "prompt": "Fotografía editorial de estudio, varios marcos de plástico apilados junto a piezas de armazón interno gris oscuro tipo esqueleto mecánico abstracto, no humanoide. Luz dura lateral con sombra definida, fondo liso color hueso (#F2EFE9), composición horizontal, encuadre cenital ligeramente inclinado, profundidad de campo media, textura de plástico y metal visible, estética de precisión industrial japonesa, limpia y sobria. SIN texto, SIN letras, SIN logotipos, SIN marcas, SIN personajes, SIN robots, SIN figuras humanoides, SIN cajas de producto, SIN watermark.",
+    "estado": "pendiente"
+  },
+  {
+    "id": "grado-perfect-grade",
+    "destino": "src/assets/grado-perfect-grade.jpg",
+    "coleccion": "gunpla",
+    "uso": "Ficha de grado Perfect Grade",
+    "prioridad": 3,
+    "aspecto": "3:2",
+    "familia": "grados",
+    "prompt": "Fotografía editorial de estudio, una torre de ocho marcos de plástico apilados con cientos de piezas minúsculas, escala imponente, junto a un destornillador de precisión. Luz dura lateral con sombra definida, fondo liso color grafito (#2A2A2A), composición horizontal, encuadre cenital ligeramente inclinado, profundidad de campo media, textura de plástico y metal visible, estética de precisión industrial japonesa, limpia y sobria. SIN texto, SIN letras, SIN logotipos, SIN marcas, SIN personajes, SIN robots, SIN figuras humanoides, SIN cajas de producto, SIN watermark.",
+    "estado": "pendiente"
+  },
+  {
+    "id": "art-herramientas",
+    "destino": "src/assets/art-herramientas.jpg",
+    "coleccion": "articles",
+    "uso": "herramientas-para-armar-gunpla",
+    "prioridad": 1,
+    "aspecto": "3:2",
+    "familia": "proceso",
+    "prompt": "Fotografía editorial de estudio, herramienta de modelismo ordenada sobre un tapete de corte verde oscuro: pinza de corte de una hoja, lima, cúter de precisión y limas de esponja. Luz dura lateral con sombra definida, fondo liso color hueso (#F2EFE9), composición horizontal, encuadre cenital ligeramente inclinado, profundidad de campo media, textura de plástico y metal visible, estética de precisión industrial japonesa, limpia y sobria. SIN texto, SIN letras, SIN logotipos, SIN marcas, SIN personajes, SIN robots, SIN figuras humanoides, SIN cajas de producto, SIN watermark.",
+    "estado": "pendiente"
+  },
+  {
+    "id": "art-panel-lining",
+    "destino": "src/assets/art-panel-lining.jpg",
+    "coleccion": "articles",
+    "uso": "panel-lining-topcoat-acabados",
+    "prioridad": 1,
+    "aspecto": "3:2",
+    "familia": "proceso",
+    "prompt": "Fotografía editorial de estudio, un plumón de línea fina y un aerógrafo apoyados junto a una pieza de plástico gris con ranuras marcadas en tinta oscura. Luz dura lateral con sombra definida, fondo liso color grafito (#2A2A2A), composición horizontal, encuadre cenital ligeramente inclinado, profundidad de campo media, textura de plástico y metal visible, estética de precisión industrial japonesa, limpia y sobria. SIN texto, SIN letras, SIN logotipos, SIN marcas, SIN personajes, SIN robots, SIN figuras humanoides, SIN cajas de producto, SIN watermark.",
+    "estado": "pendiente"
+  },
+  {
+    "id": "art-amarilleo",
+    "destino": "src/assets/art-amarilleo.jpg",
+    "coleccion": "articles",
+    "uso": "por-que-amarillean-los-gunpla",
+    "prioridad": 2,
+    "aspecto": "3:2",
+    "familia": "proceso",
+    "prompt": "Fotografía editorial de estudio, dos piezas idénticas de plástico blanco lado a lado, una limpia y otra con tono amarillento, bajo un haz de luz dura que insinúa exposición solar. Luz dura lateral con sombra definida, fondo liso color hueso (#F2EFE9), composición horizontal, encuadre cenital ligeramente inclinado, profundidad de campo media, textura de plástico y metal visible, estética de precisión industrial japonesa, limpia y sobria. SIN texto, SIN letras, SIN logotipos, SIN marcas, SIN personajes, SIN robots, SIN figuras humanoides, SIN cajas de producto, SIN watermark.",
+    "estado": "pendiente"
+  },
+  {
+    "id": "art-importar",
+    "destino": "src/assets/art-importar.jpg",
+    "coleccion": "articles",
+    "uso": "importar-gunpla-a-mexico",
+    "prioridad": 2,
+    "aspecto": "3:2",
+    "familia": "proceso",
+    "prompt": "Fotografía editorial de estudio, una caja de cartón corrugado sin marcas, cerrada con cinta, junto a etiquetas de paquetería en blanco y un sello de aduana genérico sin texto legible. Luz dura lateral con sombra definida, fondo liso color hueso (#F2EFE9), composición horizontal, encuadre cenital ligeramente inclinado, profundidad de campo media, textura de plástico y metal visible, estética de precisión industrial japonesa, limpia y sobria. SIN texto, SIN letras, SIN logotipos, SIN marcas, SIN personajes, SIN robots, SIN figuras humanoides, SIN cajas de producto, SIN watermark.",
+    "estado": "pendiente"
+  },
+  {
+    "id": "art-primer-gunpla",
+    "destino": "src/assets/art-primer-gunpla.jpg",
+    "coleccion": "articles",
+    "uso": "como-armar-tu-primer-gunpla",
+    "prioridad": 1,
+    "aspecto": "3:2",
+    "familia": "proceso",
+    "prompt": "Fotografía editorial de estudio, dos manos separando una pieza pequeña de plástico gris de su marco con una pinza de corte, sobre un tapete de corte, primer plano de las manos y la herramienta. Luz dura lateral con sombra definida, fondo liso color hueso (#F2EFE9), composición horizontal, encuadre cenital ligeramente inclinado, profundidad de campo media, textura de plástico y metal visible, estética de precisión industrial japonesa, limpia y sobria. SIN texto, SIN letras, SIN logotipos, SIN marcas, SIN personajes, SIN robots, SIN figuras humanoides, SIN cajas de producto, SIN watermark.",
+    "estado": "pendiente"
+  }
+]

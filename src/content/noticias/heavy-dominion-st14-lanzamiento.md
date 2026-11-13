@@ -1,5 +1,5 @@
 ---
-titulo: "Heavy Dominion y otros tres starter decks del Gundam Card Game"
+titulo: 'Heavy Dominion [ST14] y nuevos starter decks Gundam'
 descripcion: Bandai lanza el 25 de septiembre de 2026 cuatro starter decks del Gundam Card Game (ST11 a ST14), entre ellos Heavy Dominion, a 15.99 dólares cada uno.
 fecha: 2026-09-18
 categoria: lanzamientos

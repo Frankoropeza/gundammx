@@ -2,10 +2,11 @@
 titulo: 'Herramientas para armar Gunpla: la lista mínima real'
 resumen: 'Las listas que circulan mezclan lo indispensable con lo aspiracional. Qué necesitas de verdad para el primer kit y qué puedes posponer.'
 fecha: 2026-09-07
+actualizada: '2026-11-12'
 tema: gunpla
 categoria: gunpla
 nivel: principiante
-lectura_min: 4
+lectura_min: 10
 universos: []
 series: []
 keyword_principal: 'herramientas para armar gunpla'
@@ -15,7 +16,7 @@ keywords_secundarias:
   - 'que necesito para armar un gunpla'
   - 'nipper gunpla'
 seo:
-  titulo: 'Herramientas para armar Gunpla: la lista mínima real'
+  titulo: 'Herramientas para Gunpla: lista mínima real'
   descripcion: 'Qué herramientas necesitas de verdad para armar tu primer Gunpla, cuáles puedes posponer y cuáles solo tienen sentido si vas a pintar o dar acabados.'
 faq:
   - pregunta: '¿Puedo armar un Gunpla sin herramientas?'
@@ -27,18 +28,24 @@ faq:
   - pregunta: '¿Dónde consigo herramientas en México?'
     respuesta: 'En la sección de servicios del sitio hay cuatro proveedores registrados de herramientas y pinturas, y en el directorio hay tiendas marcadas explícitamente como que venden herramientas. Conviene revisar la ficha de cada una antes de ir.'
 referencias:
-  - titulo: 'Gunpla — Wikipedia (grados, escalas y características de armado)'
-    url: 'https://en.wikipedia.org/wiki/Gunpla'
-  - titulo: 'Historia de Bandai Spirits — sitio oficial'
-    url: 'https://www.bandaispirits.co.jp/e/about/history/'
-imagen: ../../assets/gen-art-herramientas-para-armar-gunpla.jpg
-imagen_alt: "Herramientas de modelismo ordenadas sobre un tapete de corte."
-imagen_credito: gen-art-herramientas-para-armar-gunpla
+  - titulo: 'BANDAI HOBBY — Gunpla Guide'
+    url: 'https://satellite.bandai-hobby.net/For_Oversea_Customer/images/pdf/GNC_web_2023.pdf'
+  - titulo: 'Tamiya — Tools & Paints'
+    url: 'https://www.tamiya.com/english/products/list.html?genre_item=e_50'
+  - titulo: 'ModelismoMX — herramientas y precios observados'
+    url: 'https://modelismomx.com/collections/herramientas'
+imagen: ../../assets/guia-herramientas-para-armar-gunpla.webp
+imagen_alt: 'Cortador, cuchilla, pinzas, lijas y separador de piezas ordenados por etapa de trabajo.'
+imagen_credito: guia-herramientas-para-armar-gunpla
 ---
 
 Casi todas las listas de herramientas para Gunpla tienen el mismo problema: mezclan lo que necesitas hoy con lo que quizá necesites en dos años. El resultado es que mucha gente gasta en su primer kit más en herramientas que en el kit.
 
 Esta lista está ordenada por el momento en que cada cosa empieza a hacer falta.
+
+![Herramientas genéricas agrupadas en corte, limpieza, montaje y acabado.](../../assets/guia-herramientas-para-armar-gunpla-proceso.webp)
+
+*Imagen ilustrativa: herramientas sin marca para explicar funciones; verifica las instrucciones del fabricante de cada producto.*
 
 ## El mínimo indispensable
 
@@ -80,7 +87,7 @@ Cuando termines tu segundo o tercer kit y empieces a ver los restos de corte. An
 
 Aquí ya no hablamos de armar, sino de terminar. Panel liner, pinturas, aerógrafo, cabina de pintura.
 
-#### Solo si vas a pintar
+### Solo si vas a pintar
 
 Es una decisión distinta a la de armar, con su propia curva y su propio presupuesto. No la mezcles con la compra inicial: el proceso completo de acabados está en [panel lining, topcoat y acabados](/articulos/panel-lining-topcoat-acabados/).
 
@@ -94,6 +101,20 @@ Es una decisión distinta a la de armar, con su propia curva y su propio presupu
 | Pinzas | Intermedio | Colocar piezas pequeñas y calcas | Sí, con cuidado |
 | Panel liner | Acabado | Marcar las líneas del blindaje | Opcional |
 | Pinturas y aerógrafo | Acabado | Pintura completa | Opcional |
+
+## Presupuesto por etapas
+
+Los precios cambian por marca, disponibilidad e importación. En vez de publicar una cifra universal, conviene comparar el producto exacto y comprobar si está disponible. El 12 de noviembre de 2026, ModelismoMX mostraba ejemplos como cinta Vallejo de 1 mm en **$100 MXN**, pincel Vallejo Detail No. 2 en **$110 MXN**, Tamiya Plastic Scriber II en **$370 MXN** y Tamiya Fine Pin Vise en **$850 MXN**. Son observaciones fechadas, no precios recomendados ni garantía de inventario.
+
+| Etapa | Compra razonable | Qué debes evitar |
+|---|---|---|
+| Primer kit | Cortador para plástico | Paquetes grandes de herramientas sin uso claro |
+| Limpieza | Abrasivos y cuchilla con repuestos | Un solo grano para todo |
+| Calcomanías | Pinzas y cotonetes | Herramientas metálicas que rayen la pieza |
+| Pintura | Protección, ventilación y consumibles compatibles | Comprar aerógrafo sin resolver extracción |
+| Modificación | Scriber, brocas y guías | Herramientas avanzadas antes de practicar |
+
+No compares sólo el precio inicial. Una herramienta con repuestos disponibles y uso claro puede costar menos durante varios proyectos que un set que obliga a reemplazar todo. Aun así, ninguna compra sustituye la técnica de corte en dos tiempos.
 
 ## El kit inicial en tres artículos
 
@@ -115,6 +136,39 @@ Cuatro que cuestan piezas:
 - **Girar el cortador.** Se corta recto; girar tuerce el plástico y deja el punto blanco.
 - **Cortar el marco entero de golpe.** Ir pieza por pieza, siguiendo el orden del instructivo.
 - **Trabajar sobre las piernas.** Las piezas pequeñas se pierden. Superficie plana y clara.
+
+## Mantenimiento y seguridad
+
+Limpia residuos secos con un paño y guarda filos con tapa. No uses el cortador de acabado para runner grueso, alambre o metal. Una mella invisible puede comprimir el siguiente gate y producir la marca que intentabas evitar.
+
+1. Revisa filo, tornillo y alineación antes de la sesión.
+2. Corta siempre lejos de dedos y rostro.
+3. Cambia hojas desafiladas con la herramienta indicada.
+4. Deposita hojas usadas en un recipiente rígido cerrado.
+5. Separa herramientas de pintura y de corte para no contaminarlas.
+6. Guarda solventes y aerosoles según su etiqueta, lejos de calor.
+
+Las mascarillas para polvo no sustituyen una solución de ventilación para vapores. Antes de pintar, consulta la guía específica y la ficha de seguridad del producto. El equipo de protección se elige por el peligro real, no por apariencia.
+
+## Cómo evaluar una herramienta antes de comprar
+
+Pregunta qué problema resuelve, con qué materiales es compatible y qué mantenimiento exige. Para un cortador importa el tipo de plástico y el grosor máximo; para una lija, el sistema de grano y si admite agua; para una pintura, su química, diluyente y recubrimiento compatible.
+
+Desconfía de afirmaciones absolutas como “no deja ninguna marca” o “sirve para todos los plásticos”. El resultado depende del gate, geometría, técnica y material. Prueba en runner sobrante antes de tocar una pieza visible.
+
+![Mesa compacta con el conjunto mínimo y, aparte, herramientas avanzadas aún guardadas.](../../assets/guia-herramientas-para-armar-gunpla-resultado.webp)
+
+*Imagen ilustrativa: comparación entre equipo básico y avanzado, sin marcas ni productos identificables.*
+
+## Lista mínima para distintos objetivos
+
+**Armado directo:** cortador, charola y buena luz. Añade una lija fina cuando quieras limpiar mejor.
+
+**Acabado sin pintura:** cortador, cuchilla, progresión de abrasivos, pinzas, panel liner compatible y materiales para calcas.
+
+**Pintura completa:** todo lo anterior más sistema de sujeción, primer, pinturas compatibles, limpieza, extracción y protección adecuada. Consulta [imprimación para Gunpla](/articulos/imprimacion-para-gunpla/) antes de comprar aerosoles.
+
+**Modificación:** agrega herramientas sólo para la operación concreta: scriber y cinta guía para paneles; broca y perno para reparación; masilla y espátula para relleno. Comprar por proyecto mantiene la mesa legible y el presupuesto bajo control.
 
 El proceso completo de armado, paso a paso, está en [cómo armar tu primer Gunpla](/articulos/como-armar-tu-primer-gunpla/).
 

@@ -35,7 +35,9 @@ imagen_credito: gen-art-como-fotografiar-tu-gunpla
 
 Un buen armado se puede ver mal en foto, y uno sencillo puede verse espectacular con la luz correcta. La diferencia
 casi nunca es la cámara: es la luz, el fondo y el ángulo. Esta guía cubre lo mínimo para que tu Gunpla se vea bien
-antes de subirlo al [Hangar de la comunidad](https://comunidad.gundam.mx/hangar/).
+antes de subirlo al [Hangar de la comunidad](https://comunidad.gundam.mx/hangar/). Si todavía estás preparando el
+modelo, comienza por [cómo armar tu primer Gunpla](/articulos/como-armar-tu-primer-gunpla/) y deja la sesión de fotos
+para cuando las piezas estén firmes y limpias.
 
 ## Luz: la variable que más cambia el resultado
 
@@ -50,6 +52,8 @@ el detalle del molde. Lo que funciona mejor:
 
 El flash integrado viene desde el mismo ángulo que la lente, así que aplana la figura y genera un brillo plano sobre
 el plástico. Si tu único recurso es el flash, mejor apaga la luz del techo y usa una lámpara de mesa a un lado.
+Las lámparas y pinzas que ya usas en la mesa de trabajo también pueden servir; consulta la
+[guía de herramientas para Gunpla](/articulos/herramientas-para-armar-gunpla/) antes de comprar equipo adicional.
 
 ## Fondo: menos es más
 
@@ -62,7 +66,7 @@ el plástico. Si tu único recurso es el flash, mejor apaga la luz del techo y u
 
 Evita fondos con texto, patrones o muebles detrás: el ojo se va ahí antes que a la figura.
 
-#### El truco de la cartulina curva
+### El truco de la cartulina curva
 
 Pega la cartulina a la pared por arriba y déjala caer en curva hasta la mesa, sin doblez. Esa curva elimina la línea
 del horizonte y hace que el fondo se vea infinito, como en un estudio de producto.
@@ -77,10 +81,14 @@ del horizonte y hace que el fondo se vea infinito, como en un estudio de product
   aplica la técnica de [macrofotografía](https://es.wikipedia.org/wiki/Macrofotograf%C3%ADa), enfocando de cerca y
   con suficiente luz para que el enfoque automático no falle.
 
-##### Estabilidad: el paso que todos se saltan
+### Estabilidad: el paso que todos se saltan
 
 Una foto ligeramente movida arruina el detalle que tanto costó armar. Apoya el codo en la mesa o usa un trípode de
 celular económico; la diferencia entre foto borrosa y foto nítida casi siempre es solo eso.
+
+Si quieres que la cámara registre mejor las líneas y el volumen, revisa primero los
+[acabados de panel lining y topcoat](/articulos/panel-lining-topcoat-acabados/): una aplicación limpia suele ser más
+visible en foto que cualquier filtro digital.
 
 ## Checklist antes de subir la foto
 

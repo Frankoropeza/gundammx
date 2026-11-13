@@ -7,7 +7,7 @@
  * El script en línea corre justo después del <details>, antes de pintarlo: sin parpadeo ni CLS.
  */
 interface Props { titulo: string; nivel?: 'h2' | 'h3' | 'p'; id?: string; class?: string; claseTitulo?: string }
-const { titulo, nivel = 'h2', id, class: cls = '', claseTitulo = '' } = Astro.props;
+const { titulo, nivel = 'h2', id, class: cls = '', claseTitulo = '' } = Astro.props as Props;
 const Tag = nivel;
 ---
 <details open data-plegable class:list={['group/pl', cls]}>
