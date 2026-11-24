@@ -1,6 +1,6 @@
 ---
-titulo: "Gundam Card Game: Stardust Trails [GD06] sale el 30 de octubre"
-descripcion: El sexto booster del Gundam Card Game, Stardust Trails [GD06], sale el 30 de octubre de 2026 a 4.99 dólares por sobre e incorpora Gundam ZZ y 0083 Stardust Memory.
+titulo: "Gundam Card Game: Stardust Trails [GD06] se retrasa en Latinoamérica"
+descripcion: Stardust Trails [GD06] tiene fecha del 30 de octubre en Estados Unidos. Bandai anunció un retraso en Latinoamérica y excluyó el set del Regional de CDMX.
 fecha: 2026-09-28
 categoria: lanzamientos
 fuente_nombre: GUNDAM CARD GAME (sitio oficial)
@@ -8,9 +8,7 @@ fuente_url: https://www.gundam-gcg.com/en/products/gd06.html
 tags: [tcg, gd06, stardust-trails, gundam-zz, gundam-0083]
 ---
 
-Bandai pone a la venta el **30 de octubre de 2026** *Stardust Trails* [GD06], el sexto booster del Gundam Card
-Game. Según la ficha oficial, cada sobre trae **12 cartas** y tiene un precio de lista de **4.99 dólares** en
-Estados Unidos.
+*Stardust Trails* [GD06] es la sexta expansión del Gundam Card Game. La [ficha de Bandai para Estados Unidos](https://www.gundam-gcg.com/en/products/gd06.html) indica el **30 de octubre de 2026** y un precio de lista de **4.99 dólares** por sobre de **12 cartas**. La ficha no da una fecha ni un precio para México.
 
 ## Qué trae
 
@@ -26,16 +24,10 @@ colección tiene 135 cartas más 8 tokens, repartidas así:
 | Especial | 5 |
 | Token | 8 |
 
-## Por qué importa
+## Retraso en Latinoamérica
 
-Es el primer booster después de los cuatro starter decks del 25 de septiembre y llega un mes antes del
-**Regional oficial del 22 de noviembre en la Ciudad de México**, según la
-[página de Regionals](https://www.gundam-gcg.com/en/events/CS26-27Regionals_2.html). El siguiente set,
-*Blazing Fist* [GD07], está anunciado para el 29 de enero de 2027 en el
-[catálogo oficial](https://www.gundam-gcg.com/en/products/list.php).
+El [12 de noviembre, Bandai anunció](https://x.com/GUNDAM_GCG_ENG/status/2120819119897321643) un retraso en la distribución para Latinoamérica y aclaró que las cartas de GD06 **no se podían usar** en el [Regional de CDMX del 22 de noviembre](https://www.gundam-gcg.com/en/events/CS26-27Regionals_2.html).
 
 ## Y en México
 
-El juego se publica en inglés; no hay edición en español. Dónde conseguir cartas pagando en pesos y cómo
-inscribirse al Regional está en [el Gundam Card Game en México](/articulos/gundam-card-game-en-mexico/). Todas las
-fechas de la temporada están en el [calendario de lanzamientos](/lanzamientos/).
+La nueva fecha para México está pendiente de verificación. Antes de apartar sobres o una caja, consulta con tu tienda cuándo espera recibirlos. Para empezar a jugar o encontrar tiendas, consulta la [guía del Gundam Card Game en México](/articulos/gundam-card-game-en-mexico/) y el [calendario de lanzamientos](/lanzamientos/).

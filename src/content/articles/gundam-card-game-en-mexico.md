@@ -2,7 +2,7 @@
 titulo: 'Gundam Card Game (TCG) en México: sets, torneos y dónde comprar'
 resumen: 'El juego de cartas oficial de Gundam salió en julio de 2025 y ya tiene torneos oficiales en la Ciudad de México. Qué sets hay, cuáles vienen, en qué idioma se juega y dónde se consigue pagando en pesos.'
 fecha: 2026-09-09
-actualizada: '2026-09-28'
+actualizada: '2026-11-23'
 tema: mexico
 categoria: juegos
 nivel: principiante
@@ -23,18 +23,20 @@ faq:
   - pregunta: '¿El Gundam Card Game está en español?'
     respuesta: 'No. Al 28 de septiembre de 2026 el sitio oficial publica el juego en japonés, inglés, chino y tailandés, sin edición en español. En México se juega con las cartas en inglés.'
   - pregunta: '¿Hay torneos oficiales de Gundam Card Game en México?'
-    respuesta: 'Sí. La Ciudad de México es sede latinoamericana de los Regionals oficiales: hubo uno el 23 de agosto de 2026 y el siguiente es el 22 de noviembre de 2026 en Expo Reforma, colonia Juárez, organizado por SangSang. El Regional Championship de Latinoamérica de la temporada anterior también se jugó ahí, el 10 de enero de 2026.'
+    respuesta: 'Sí. La Ciudad de México es sede latinoamericana de los Regionals oficiales: el calendario de Bandai registró fechas el 23 de agosto y el 22 de noviembre de 2026 en Expo Reforma, colonia Juárez. SangSang figura como organizador. El Regional Championship de Latinoamérica de la temporada anterior también se jugó ahí, el 10 de enero de 2026.'
   - pregunta: '¿Qué conviene comprar para empezar?'
     respuesta: 'Un starter deck: trae un mazo de 50 cartas listo para jugar, sus 10 cartas de recurso y hoja de reglas. Los más recientes (ST11 a ST14) salieron el 25 de septiembre de 2026 a 15.99 dólares de precio de lista en Estados Unidos.'
   - pregunta: '¿El Gundam Card Game es lo mismo que el Gunpla?'
     respuesta: 'No. Es otra línea de producto de Bandai bajo la misma licencia: el Gunpla son model kits para armar y el GCG es un juego de cartas coleccionables, con expansiones y reglas propias.'
   - pregunta: '¿Cuándo sale Stardust Trails [GD06]?'
-    respuesta: 'El 30 de octubre de 2026, a 4.99 dólares por sobre de 12 cartas. Incorpora Mobile Suit Gundam ZZ y Gundam 0083: Stardust Memory.'
+    respuesta: 'En Estados Unidos, Bandai listó el 30 de octubre de 2026 y un precio de 4.99 dólares por sobre de 12 cartas. Bandai anunció un retraso en Latinoamérica; la nueva fecha para México está pendiente de verificación.'
 referencias:
   - titulo: 'GUNDAM CARD GAME — catálogo oficial de productos (fechas y precios de lista)'
     url: 'https://www.gundam-gcg.com/en/products/list.php'
   - titulo: 'GUNDAM CARD GAME — Stardust Trails [GD06], ficha oficial'
     url: 'https://www.gundam-gcg.com/en/products/gd06.html'
+  - titulo: 'GUNDAM CARD GAME — aviso del 12 de noviembre sobre GD06 en Latinoamérica'
+    url: 'https://x.com/GUNDAM_GCG_ENG/status/2120819119897321643'
   - titulo: 'GUNDAM CARD GAME — Heavy Dominion [ST14], ficha oficial (contenido del starter deck)'
     url: 'https://www.gundam-gcg.com/en/products/st14.html'
   - titulo: 'GUNDAM CARD GAME — Regionals de la temporada 26-27 (sedes y fechas por región)'
@@ -56,14 +58,11 @@ imagen_alt: "Manos de dos jugadores sobre un tapete con cartas boca abajo en un 
 imagen_credito: gen-art-gundam-card-game-en-mexico
 ---
 
-> **Nota de vigencia.** Actualizado el **28 de septiembre de 2026** contra el sitio oficial del juego. Esta
-> versión corrige dos datos de la anterior: el juego no es de 2022 sino de **2025**, y **sí hay torneos
-> oficiales en México**. Si conoces otra tienda mexicana que lo venda, repórtala desde
-> [reportar un dato](/reportar/).
+> **Actualización del 23 de noviembre de 2026.** La fecha del 30 de octubre para Stardust Trails [GD06] corresponde a Estados Unidos. Bandai anunció un retraso para Latinoamérica. Si conoces otra tienda mexicana que venda el juego, puedes [reportar un dato](/reportar/).
 
 El **Gundam Card Game** (GCG) es el juego de cartas coleccionables oficial de la franquicia. Salió a nivel
 internacional el **11 de julio de 2025**, se juega en inglés y ya tiene circuito oficial en la Ciudad de
-México: el próximo Regional es el **22 de noviembre de 2026** en Expo Reforma. Aquí están los sets, el
+México. Bandai programó el Regional de noviembre para el **22 de noviembre de 2026** en Expo Reforma. Aquí están los sets, el
 calendario y cómo conseguir cartas pagando en pesos.
 
 ## Qué es el Gundam Card Game
@@ -84,6 +83,8 @@ Fechas y precios de lista en Estados Unidos, según el catálogo oficial:
 | **Stardust Trails [GD06]** — con *Gundam ZZ* y *0083: Stardust Memory* | Booster | **30 oct 2026** | 4.99 USD por sobre de 12 cartas |
 | Blazing Fist [GD07] | Booster | 29 ene 2027 | sin precio publicado |
 
+**Para México:** [Bandai anunció un retraso de GD06 en Latinoamérica](https://x.com/GUNDAM_GCG_ENG/status/2120819119897321643). No hemos verificado la nueva fecha para México; la entrega puede variar según la tienda.
+
 La lista completa de cartas de cada set está en la sección *Cards* del sitio oficial, en inglés.
 
 ## ¿Hay cartas en español?
@@ -98,7 +99,7 @@ La Ciudad de México es la sede latinoamericana del circuito oficial de Bandai:
 - **Regional Championship 25-26 de Latinoamérica:** 10 de enero de 2026, Expo Reforma (Av. Morelos 67,
   colonia Juárez).
 - **Regionals de la temporada 26-27:** 23 de agosto de 2026 y **22 de noviembre de 2026**, ambos en Expo
-  Reforma, organizados por SangSang. El registro se hace desde la página oficial del evento.
+  Reforma, con SangSang como organizador. Bandai no permitió usar cartas de GD06 en el Regional del 22 de noviembre.
 - **Gran final mundial 26-27:** 13 y 14 de marzo de 2027, solo para jugadores invitados.
 
 El evento de noviembre está también en el [calendario de eventos](/eventos/).
