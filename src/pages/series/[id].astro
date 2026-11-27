@@ -34,7 +34,7 @@ const { Content } = await render(serie);
 const rutaTexto: Record<string, string> = { 'empieza-aqui': 'Empieza aquí', profundiza: 'Profundiza en la continuidad', alternativa: 'Alternativa independiente' };
 const base = { site: Astro.site, url: Astro.url.pathname };
 const migas = [{ nombre: 'Series', href: '/series/' }, { nombre: d.titulo, href: `/series/${serie.id}/` }];
-// Google exige `image` en Movie/TVSeries para resultados enriquecidos (Ahrefs Site Audit 28-sep).
+// Google exige `image` en Movie/TVSeries para resultados enriquecidos (el estudio de keywords Site Audit 28-sep).
 const imagenSchema = d.imagen ? (await getImage({ src: d.imagen, width: 1200, format: 'jpg' })).src : '/og/series.png';
 const schemas = [schemaMigaDePan(base, migas), schemaSerie(base, { titulo: d.titulo, resumen: d.resumen, anio: d.anio, episodios: d.episodios, formato: d.formato, direccion: d.direccion, estudio: d.estudio, fechaInicio: d.fecha_inicio, fechaFin: d.fecha_fin, imagen: imagenSchema })];
 ---
