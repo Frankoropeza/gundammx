@@ -72,7 +72,6 @@ const modificadaIso = fechaIso(fechaModificacion ?? fechaPublicacion);
 <title>{tituloCompleto}</title>
 <meta name="description" content={descripcionCompleta} />
 <link rel="canonical" href={canonical} />
-<meta name="ahrefs-site-verification" content={SITE.ahrefs.verificacion} />
 <meta name="robots" content={noindex ? 'noindex,follow' : 'max-image-preview:large'} />
 
 <meta property="og:type" content={tipo} />
@@ -97,4 +96,3 @@ const modificadaIso = fechaIso(fechaModificacion ?? fechaPublicacion);
 
 {schemas.map((s) => <script is:inline type="application/ld+json" set:html={serializarJsonLd(s)} />)}
 
-<script is:inline src="https://analytics.ahrefs.com/analytics.js" data-key={SITE.ahrefs.analyticsKey} async></script>
