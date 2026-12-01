@@ -17,4 +17,6 @@ const Tag = nivel;
   </summary>
   <slot />
 </details>
-<script is:inline>(function(d){var m=matchMedia('(max-width: 767px)');if(m.matches)d.open=false;d.addEventListener('toggle',function(){if(!d.open&&!m.matches)d.open=true});m.addEventListener('change',function(e){if(!e.matches)d.open=true})})(document.currentScript.previousElementSibling)</script>
+{/* COD-05 · excepción «prepintado»: debe correr justo tras el <details> y antes de pintar;
+    como módulo diferido el bloque se pintaría abierto y luego se cerraría (CLS). */}
+<script is:inline data-cod05="prepintado">(function(d){var m=matchMedia('(max-width: 767px)');if(m.matches)d.open=false;d.addEventListener('toggle',function(){if(!d.open&&!m.matches)d.open=true});m.addEventListener('change',function(e){if(!e.matches)d.open=true})})(document.currentScript.previousElementSibling)</script>

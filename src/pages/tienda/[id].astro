@@ -87,7 +87,7 @@ const schemas = [
 
     {(d.imagen || d.galeria.length > 0) && (
       <div class="mt-10 grid gap-3 sm:grid-cols-3">
-        {d.imagen && <Image src={d.imagen} alt={d.imagen_alt ?? d.nombre} width={1200} height={800} class="aspect-[3/2] w-full object-cover sm:col-span-2" loading="eager" />}
+        {d.imagen && <Image src={d.imagen} alt={d.imagen_alt ?? d.nombre} width={1200} height={800} class="aspect-[3/2] w-full object-cover sm:col-span-2" loading="eager" fetchpriority="high" />}
         {d.galeria.slice(0, 2).map((g) => <Image src={g.src} alt={g.alt} width={600} height={400} class="aspect-[3/2] w-full object-cover" loading="lazy" />)}
       </div>
     )}

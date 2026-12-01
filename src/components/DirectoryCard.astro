@@ -57,6 +57,7 @@ const dataEstados = estadosDe(tienda).join('|');
       height={720}
       class="aspect-[4/3] w-full object-cover"
       loading={prioridad ? 'eager' : 'lazy'}
+      fetchpriority={prioridad ? 'high' : undefined}
       decoding="async"
     />
   ) : null}

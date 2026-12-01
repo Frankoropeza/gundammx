@@ -7,6 +7,11 @@ export default defineConfig({
   site: process.env.PUBLIC_SITE_URL ?? 'https://gundam.mx',
   cacheDir: '.astro',
   vite: {
+    // COD-05: ningún <script> ejecutable se incrusta en el HTML: los .js salen a
+    // /_astro/ (caché de un año) y la CSP puede exigir script-src 'self'.
+    build: {
+      assetsInlineLimit: (file) => (file.endsWith('.js') ? false : undefined),
+    },
     cacheDir: '.astro/vite',
   },
   // Servicio de imagen propio: conserva AVIF como salida cuando el original ya es AVIF.

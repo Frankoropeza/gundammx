@@ -10,11 +10,12 @@
     "test": "node --test src/lib/*.test.mjs",
     "check": "astro check && npm run check:directorio",
     "build": "npm run check && astro build && npm run check:directorio:dist && pagefind --site dist",
-    "postbuild": "node scripts/build-id.mjs",
+    "postbuild": "node scripts/build-id.mjs && node scripts/check-codigo.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "check:directorio:avisos": "node scripts/check-directorio.mjs",
-    "inventario:actualizar": "node scripts/check-directorio-dist.mjs --actualizar-inventario"
+    "inventario:actualizar": "node scripts/check-directorio-dist.mjs --actualizar-inventario",
+    "check:codigo": "node scripts/check-codigo.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^6.0.0",
