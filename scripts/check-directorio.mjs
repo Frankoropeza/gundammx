@@ -33,6 +33,24 @@ export const UMBRALES = {
   */
 export const TOPE_AVISOS = 12;
 
+/**
+ * Deuda de caducidad DECLARADA (trinquete). La evidencia envejece sola: el
+ * reloj suma avisos sin que nadie toque un dato, y entonces el tope deja de
+ * medir regresiones y empieza a bloquear cualquier despliegue. En vez de
+ * subir el tope —que este script prohíbe— la caducidad conocida se declara una
+ * por una en scripts/directorio-deuda.json y se informa aparte. El trinquete
+ * sólo puede apretar: si aparece una caducidad NO declarada cuenta como aviso,
+ * y si una declarada ya se resolvió, el script falla hasta que se borre de la
+ * lista. Re-verificar una ficha = borrar su línea.
+ */
+const DEUDA_FILE = 'scripts/directorio-deuda.json';
+const deuda = (() => {
+  try { return JSON.parse(readFileSync(DEUDA_FILE, 'utf8')); } catch { return { caducidad: [] }; }
+})();
+const declarada = new Set(deuda.caducidad ?? []);
+const caducados = [];                       // { id, texto }
+const cad = (archivo, id, m) => caducados.push({ id: `${archivo}|${id}`, texto: `${archivo}: ${m}` });
+
 const DIR = 'src/content/tiendas';
 const errores = [];
 const avisos = [];
@@ -101,7 +119,7 @@ for (const { archivo, d, cuerpo } of fichas) {
     const meses = mesesDesde(v.fecha);
     if (esFutura(v.fecha)) err(archivo, `verificacion.fecha está en el futuro: ${v.fecha}`);
     const tope = v.estado === 'verificada' ? UMBRALES.MESES_CADUCIDAD_VERIFICADA : UMBRALES.MESES_CADUCIDAD_RESTO;
-    if (meses > tope) avi(archivo, `verificación caducada: ${meses.toFixed(1)} meses (tope ${tope})`);
+    if (meses > tope) cad(archivo, 'verificacion', `verificación caducada: ${meses.toFixed(1)} meses (tope ${tope})`);
   }
   if (!ISO.test(String(d.actualizada ?? ''))) err(archivo, `actualizada no es ISO: "${d.actualizada}"`);
   else if (ISO.test(String(v.fecha ?? '')) && d.actualizada < v.fecha) err(archivo, 'actualizada es anterior a verificacion.fecha');
@@ -148,7 +166,8 @@ for (const { archivo, d } of fichas) {
     const meses = mesesDesde(e.fecha);
     const tope = e.vigencia_meses ?? 6;
     if (esFutura(e.fecha)) err(archivo, `evidencia con fecha futura: ${e.fecha}`);
-    else if (meses > tope) avi(archivo, `evidencia vencida (${meses.toFixed(1)} de ${tope} meses): "${String(e.afirmacion).slice(0, 60)}…"`);
+    else if (meses > tope) cad(archivo, `evidencia|${String(e.afirmacion).slice(0, 60)}`,
+      `evidencia vencida (${meses.toFixed(1)} de ${tope} meses): "${String(e.afirmacion).slice(0, 60)}…"`);
   }
 }
 
@@ -175,15 +194,38 @@ for (const campo of ['descripcion_corta', 'cuerpo']) {
 }
 
 /* ---------------------------------------------------------------- */
+/* Trinquete de caducidad: lo declarado se informa, lo nuevo cuenta. */
+const vistos = new Set(caducados.map((c) => c.id));
+const nuevos = caducados.filter((c) => !declarada.has(c.id));
+const resueltos = [...declarada].filter((id) => !vistos.has(id));
+for (const c of nuevos) avisos.push(c.texto);
+
 const estricto = process.argv.includes('--strict');
+// `--ids-caducidad` imprime el JSON que va en directorio-deuda.json, para no
+// escribir a mano 30 líneas al declarar la deuda de una tanda.
+if (process.argv.includes('--ids-caducidad')) {
+  console.log(JSON.stringify(caducados.map((c) => c.id), null, 2));
+  process.exit(0);
+}
 console.log(`\n── check:directorio — ${fichas.length} fichas ──`);
 if (errores.length) { console.log(`\nERRORES (${errores.length})`); errores.forEach((e) => console.log(`  ✗ ${e}`)); }
 if (avisos.length) { console.log(`\nAVISOS (${avisos.length})`); avisos.forEach((a) => console.log(`  · ${a}`)); }
-if (!errores.length && !avisos.length) console.log('  Sin hallazgos.');
+const declaradosVivos = caducados.filter((c) => declarada.has(c.id));
+if (declaradosVivos.length) {
+  console.log(`\nDEUDA DECLARADA DE CADUCIDAD (${declaradosVivos.length}) — re-verificar y borrar su línea de ${DEUDA_FILE}`);
+  declaradosVivos.forEach((c) => console.log(`  ⌛ ${c.texto}`));
+}
+if (resueltos.length) {
+  console.log(`\nDEUDA YA RESUELTA (${resueltos.length}) — bórrala de ${DEUDA_FILE}, el trinquete sólo aprieta`);
+  resueltos.forEach((id) => console.log(`  ✓ ${id}`));
+}
+if (!errores.length && !avisos.length && !declaradosVivos.length) console.log('  Sin hallazgos.');
 if (avisos.length > TOPE_AVISOS) {
   console.log(`\nREGRESIÓN: ${avisos.length} avisos, por encima del tope de ${TOPE_AVISOS}.`);
-  console.log('Si el aumento es legítimo, baja o ajusta TOPE_AVISOS a conciencia en este script.');
+  console.log('El tope NO se sube para silenciar un hallazgo. La caducidad conocida se declara en');
+  console.log(`${DEUDA_FILE}; cualquier otro aviso se corrige.`);
 }
-console.log(`\nResumen: ${errores.length} errores, ${avisos.length} avisos (tope ${TOPE_AVISOS})${estricto ? ' · modo estricto' : '  · modo advertencia'}\n`);
+console.log(`\nResumen: ${errores.length} errores, ${avisos.length} avisos (tope ${TOPE_AVISOS}), ${declaradosVivos.length} caducidad(es) declarada(s)${estricto ? ' · modo estricto' : '  · modo advertencia'}\n`);
 const regresion = avisos.length > TOPE_AVISOS;
-process.exit(estricto && (errores.length || regresion) ? 1 : 0);
+// process.exit() corta la escritura pendiente cuando la salida va a una tubería.
+if (estricto && (errores.length || regresion || resueltos.length)) process.exitCode = 1;
