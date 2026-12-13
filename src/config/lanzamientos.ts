@@ -25,6 +25,8 @@ export interface Lanzamiento {
   fuente: { nombre: string; url: string };
   /** Enlace interno a la pieza del sitio que lo explica. */
   enlace?: string;
+  /** Palabra clave del destino interno cuando difiere del título del lanzamiento. */
+  enlaceTexto?: string;
 }
 
 export const LANZAMIENTOS_VERIFICADO = '2026-10-28';
@@ -61,7 +63,7 @@ export const LANZAMIENTOS: Lanzamiento[] = [
   // ---------- Noviembre 2026 ----------
   { fecha: '2026-11-28', precision: 'dia', tipo: 'gunpla', titulo: 'HG 1/144 Gundam Ashtaron', detalle: 'After War Gundam X.', precio: { monto: '¥3,960', impuestos: 'incluidos' }, region: 'Japón', fuente: BHJP('7253') },
   { fecha: '2026-11', precision: 'mes', tipo: 'coleccionismo', titulo: 'Gundam Assemble: Deluxe Set 01 y Expansion Packs 03 y 04', precio: { monto: 'Deluxe ¥9,000 · Expansiones ¥3,000 c/u', impuestos: 'sin_especificar' }, fuente: BH('202611'), enlace: '/articulos/gundam-assemble-que-es/' },
-  { fecha: '2026-11-20', precision: 'dia', tipo: 'eventos', titulo: 'Abre The Gundam Base Shibuya', detalle: 'Piso 5 de Shibuya PARCO, Tokio. Con bustos del RX-78-2, el Strike Freedom y el Unicorn.', region: 'Japón', fuente: { nombre: 'GUNDAM Official', url: 'https://en.gundam-official.com/news/emxedubrxufeygcn97m1v2n1' }, enlace: '/articulos/gundam-escala-real-yokohama-odaiba/' },
+  { fecha: '2026-11-20', precision: 'dia', tipo: 'eventos', titulo: 'Abre The Gundam Base Shibuya', detalle: 'Piso 5 de Shibuya PARCO, Tokio. Con bustos del RX-78-2, el Strike Freedom y el Unicorn.', region: 'Japón', fuente: { nombre: 'GUNDAM Official', url: 'https://en.gundam-official.com/news/emxedubrxufeygcn97m1v2n1' }, enlace: '/articulos/gundam-escala-real-yokohama-odaiba/', enlaceTexto: 'Gundam Base en Japón' },
   { fecha: '2026-11-22', precision: 'dia', tipo: 'tcg', titulo: 'Regional oficial del Gundam Card Game en la Ciudad de México', detalle: 'Expo Reforma, colonia Juárez. Organizador: SangSang. Bandai no permitió usar cartas de GD06 en este Regional.', region: 'México', fuente: { nombre: 'GUNDAM CARD GAME — Regionals 26-27', url: 'https://www.gundam-gcg.com/en/events/CS26-27Regionals_2.html' }, enlace: '/articulos/gundam-card-game-en-mexico/' },
 
   // ---------- Diciembre 2026 ----------
@@ -82,7 +84,7 @@ export const LANZAMIENTOS: Lanzamiento[] = [
   // ---------- Febrero 2027 ----------
   { fecha: '2027-02', precision: 'mes', tipo: 'anime', titulo: 'Estreno en cines de Mobile Suit Gundam SEED FREEDOM ZERO en Norteamérica', detalle: 'Con versión doblada al inglés. Día exacto por confirmar. El comunicado no menciona a México.', region: 'Norteamérica', fuente: { nombre: 'Bandai Namco Filmworks — comunicado de NYCC 2026', url: 'https://www.prnewswire.com/news-releases/mobile-suit-gundam-seed-freedom-zero-coming-to-north-american-theaters-in-february-2027-announced-at-new-york-comic-con-2026-302902878.html' }, enlace: '/noticias/seed-freedom-zero-fecha-estreno/' },
   { fecha: '2027-02', precision: 'mes', tipo: 'gunpla', titulo: 'RG 1/144 Gundam Ground Type', precio: { monto: '¥4,620', impuestos: 'incluidos' }, region: 'Japón', fuente: GO_1T2027 },
-  { fecha: '2027-02', precision: 'mes', tipo: 'eventos', titulo: 'Abre The Gundam Base Osaka', detalle: 'Piso 11 de LUCUA South, Umeda.', region: 'Japón', fuente: { nombre: 'GUNDAM Official', url: 'https://en.gundam-official.com/news/uqm9czj96y1pximejy3jxug1' }, enlace: '/articulos/gundam-escala-real-yokohama-odaiba/' },
+  { fecha: '2027-02', precision: 'mes', tipo: 'eventos', titulo: 'Abre The Gundam Base Osaka', detalle: 'Piso 11 de LUCUA South, Umeda.', region: 'Japón', fuente: { nombre: 'GUNDAM Official', url: 'https://en.gundam-official.com/news/uqm9czj96y1pximejy3jxug1' }, enlace: '/articulos/gundam-escala-real-yokohama-odaiba/', enlaceTexto: 'Gundam Base en Japón' },
 
   // ---------- Marzo 2027 ----------
   { fecha: '2027-03-05', precision: 'dia', tipo: 'juegos', titulo: 'Gundam Rogue Orbit', detalle: 'PS5, Xbox Series X|S y Steam. Texto en español de España; voces en inglés y japonés.', fuente: { nombre: 'Bandai Namco Entertainment', url: 'https://www.bandainamcoent.com/news/gundam-rogue-orbit-lands-this-march-delivering-an-action-sci-fi-thrill-ride' }, enlace: '/articulos/gundam-rogue-orbit-todo-lo-que-se-sabe/' },

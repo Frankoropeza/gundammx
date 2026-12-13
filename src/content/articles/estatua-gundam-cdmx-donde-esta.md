@@ -44,7 +44,7 @@ También sirve como referencia para identificar al mobile suit. Si estás empeza
 
 La estatua se ubica en la Bandai Namco Shop México, en Nápoles 33, colonia Juárez, Ciudad de México. Está en el interior de la tienda, junto al ventanal. La fotografía tomada por GUNDAMMX el 8 de noviembre de 2026 permite reconocerla por su posición: el RX-78-2 aparece de cuerpo completo y elevado sobre su pedestal.
 
-La ubicación junto al cristal hace que la pieza tenga dos lecturas. Desde afuera funciona como una señal visible de la tienda; al entrar, el pedestal y el volumen de la figura se perciben de otra forma. Si buscas el local antes de planear una visita, la [ficha de Bandai Namco Shop](/tienda/bandai-namco-shop/) es el punto de partida dentro del sitio.
+La ubicación junto al cristal hace que la pieza tenga dos lecturas. Desde afuera funciona como una señal visible de la tienda; al entrar, el pedestal y el volumen de la figura se perciben de otra forma. Si buscas el local antes de planear una visita, [Bandai Namco Shop](/tienda/bandai-namco-shop/) es el punto de partida dentro del sitio.
 
 No hay motivo para convertir esa visita en una promesa de inventario, horarios o acceso especial. La estatua es lo que se puede confirmar en las imágenes: una exhibición del RX-78-2 dentro del espacio comercial.
 

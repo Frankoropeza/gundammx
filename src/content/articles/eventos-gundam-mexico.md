@@ -52,7 +52,7 @@ tiendas a la vez y de encontrar referencias que no están en anaquel el resto de
 más conviene aplicar criterio: en piso de convención conviven vendedores verificados con puestos cuyo
 origen de producto no se declara.
 
-[Ver en el calendario de eventos](/eventos/)
+Consulta el [Calendario de eventos](/eventos/)
 
 ## Gundam Summer Event
 
@@ -64,7 +64,7 @@ permanente y es el formato que la marca está usando para construir comunidad lo
 Es recurrente: si te lo perdiste este año, vale la pena estar pendiente del canal oficial para la
 siguiente edición.
 
-[Ver en el calendario de eventos](/eventos/)
+Consulta el [Calendario de eventos](/eventos/)
 
 ## Exposición Nacional IPMS México — EX2026
 
@@ -77,7 +77,7 @@ escala automotriz.
 Si lo tuyo es la técnica —pintura, aerografía, weathering— este es el evento donde se aprende, no la
 convención de anime.
 
-[Ver en el calendario de eventos](/eventos/)
+Consulta el [Calendario de eventos](/eventos/)
 
 ## Lo que fue y podría volver
 

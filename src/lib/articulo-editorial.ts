@@ -173,7 +173,7 @@ export function contextoHeroArticulo(entrada: EntradaContextoHero) {
   const keyword = escaparHTML(entrada.keywordPrincipal || entrada.titulo);
   const { principales, siguientes } = apartadosContexto(entrada.aprendizajes, entrada.titulo);
   const acciones = [...entrada.acciones];
-  if (acciones.length < 2) acciones.push({ texto: 'Explorar todos los artículos', href: '/articulos/' });
+  if (acciones.length < 2) acciones.push({ texto: 'Artículos', href: '/articulos/' });
   const [principal, secundaria] = acciones;
   const enlacePrincipal = `<a href="${escaparHTML(principal.href)}" class="link">${escaparHTML(principal.texto)}</a>`;
   const enlaceSecundario = `<a href="${escaparHTML(secundaria.href)}" class="link">${escaparHTML(secundaria.texto)}</a>`;

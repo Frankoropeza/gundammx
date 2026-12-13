@@ -15,7 +15,7 @@ const paginas = Array.from({ length: total }, (_, i) => i + 1);
 {total > 1 && (
   <nav aria-label="Paginación" class="mt-14 flex items-center justify-between border-t border-line pt-6">
     {actual > 1
-      ? <a href={urlDe(actual - 1)} rel="prev" class="btn-secondary">← Anterior</a>
+      ? <a href={urlDe(actual - 1)} rel="prev" class="btn-secondary">← Página {actual - 1}</a>
       : <span class="btn-secondary opacity-40" aria-disabled="true">← Anterior</span>}
 
     <ol class="hidden gap-1 sm:flex">
@@ -30,7 +30,7 @@ const paginas = Array.from({ length: total }, (_, i) => i + 1);
     <p class="font-mono text-xs text-ink-3 sm:hidden">{actual} / {total}</p>
 
     {actual < total
-      ? <a href={urlDe(actual + 1)} rel="next" class="btn-secondary">Siguiente →</a>
+      ? <a href={urlDe(actual + 1)} rel="next" class="btn-secondary">Página {actual + 1} →</a>
       : <span class="btn-secondary opacity-40" aria-disabled="true">Siguiente →</span>}
   </nav>
 )}

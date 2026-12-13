@@ -61,7 +61,7 @@ Hay un dato concreto para quien busca máquinas de gashapon en la ciudad. En la 
 
 ![Entrada de la Bandai Namco Shop México con el rótulo de GUNPLA y clientes accediendo.](../../assets/foto-bandai-namco-shop-mexico-entrada-gunpla.avif)
 
-La foto documenta ese acceso, no promete inventario ni una serie específica. La rotación forma parte del formato: llegar y encontrar máquinas no equivale a que siga disponible la colección que viste anunciada antes. Si vas a combinar la visita con la compra de modelos, revisa la [ficha de Bandai Namco Shop](/tienda/bandai-namco-shop/) y el [directorio de tiendas](/tiendas/) para ubicar canales relacionados.
+La foto documenta ese acceso, no promete inventario ni una serie específica. La rotación forma parte del formato: llegar y encontrar máquinas no equivale a que siga disponible la colección que viste anunciada antes. Si vas a combinar la visita con la compra de modelos, revisa [Bandai Namco Shop](/tienda/bandai-namco-shop/) y el [directorio de tiendas](/tiendas/) para ubicar canales relacionados.
 
 ## Cómo evitar una compra dudosa
 

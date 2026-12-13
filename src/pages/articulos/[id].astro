@@ -139,7 +139,7 @@ const rutaSidebar = ruta.map((item) => ({
 }));
 const contextoSidebar = [
   ...(hubAbierto ? [{
-    titulo: `Más sobre ${categoria.nombre}`,
+    titulo: categoria.nombre,
     href: urlCategoria(d.categoria),
     meta: 'Colección editorial',
   }] : []),
@@ -197,16 +197,16 @@ const etiquetasHero = [
 const accionPrincipal = contextoGunpla
   ? { texto: 'Comparar todos los grados', href: '/articulos/grados-de-gunpla/' }
   : series[0]
-    ? { texto: `Ver ${series[0].data.titulo}`, href: `/series/${series[0].id}/` }
+    ? { texto: series[0].data.titulo, href: `/series/${series[0].id}/` }
     : d.universos[0]
-      ? { texto: `Explorar ${nombreUniverso(d.universos[0])}`, href: `/universos/${d.universos[0]}/` }
+      ? { texto: nombreUniverso(d.universos[0]), href: `/universos/${d.universos[0]}/` }
       : hubAbierto
-        ? { texto: `Explorar ${categoria.nombre}`, href: urlCategoria(d.categoria) }
-        : { texto: 'Explorar artículos', href: '/articulos/' };
+        ? { texto: categoria.nombre, href: urlCategoria(d.categoria) }
+        : { texto: 'Artículos', href: '/articulos/' };
 const accionSecundaria = gradoActualData
-  ? { texto: `Ver ${gradoActualData.data.nombre}`, href: `/gunpla/${gradoActualData.id}/` }
+  ? { texto: gradoActualData.data.nombre, href: `/gunpla/${gradoActualData.id}/` }
   : contextoGunpla
-    ? { texto: 'Explorar Gunpla', href: '/gunpla/' }
+    ? { texto: 'Gunpla', href: '/gunpla/' }
     : { texto: 'Todos los artículos', href: '/articulos/' };
 const accionesHero = [
   { ...accionPrincipal, principal: true },

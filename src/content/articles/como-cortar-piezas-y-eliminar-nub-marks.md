@@ -37,7 +37,7 @@ Saber **cómo cortar piezas de Gunpla** consiste en controlar la fuerza que lleg
 
 Practica primero en un runner vacío o en una pieza sobrante. Los plásticos, colores y geometrías reaccionan de forma distinta, y ningún acabado posterior sustituye una prueba sencilla.
 Antes de separar nada, confirma la letra y el número de cada componente con la guía para
-[leer el manual y organizar runners](/articulos/como-leer-manual-gunpla-y-organizar-runners/).
+Consulta [Cómo leer un manual de Gunpla y organizar los runners](/articulos/como-leer-manual-gunpla-y-organizar-runners/).
 
 ## Anatomía del punto de unión
 

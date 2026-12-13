@@ -114,7 +114,7 @@ Gundam hay líneas de coleccionismo como **MOBILE SUIT ENSEMBLE**. En Japón, de
 septiembre de 2026, Bandai distribuye el **EXCEED MODEL TRINITY RX-78-2**: tres piezas de gashapon (exterior,
 estructura interna y cabina del Core Fighter) que juntas forman un busto de unos 20 centímetros, además de una
 reposición de MOBILE SUIT ENSEMBLE 15. En México, la tienda oficial de Bandai Namco maneja Gashapon y Tamashii
-Nations, según su [ficha verificada](/tienda/bandai-namco-shop/); qué modelos llegan depende de su catálogo.
+Nations, según [Bandai Namco Shop](/tienda/bandai-namco-shop/); qué modelos llegan depende de su catálogo.
 
 ### Figuras que se arman y se juegan
 

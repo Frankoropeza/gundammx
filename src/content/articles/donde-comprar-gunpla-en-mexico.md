@@ -129,7 +129,7 @@ Conviene estimar el total antes de comprometerse, no después.
 
 - Revisa el estado de verificación de la ficha y su fecha. Un dato de hace ocho meses no es un dato.
 - Si es preventa, pregunta plazo estimado y qué pasa si el kit no llega.
-- Compara contra el rango esperado en pesos que publicamos en cada [ficha de kit](/kits/).
+- Compara contra el rango esperado en pesos que publicamos en [Kits y precios](/kits/).
 
 El punto de partida honesto es saber cuánto debería costarte. Eso está medido, con kits idénticos
 comparados contra el precio de lista japonés, en [cuánto debería costar un Gunpla en

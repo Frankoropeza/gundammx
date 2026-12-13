@@ -100,5 +100,5 @@ visible en foto que cualquier filtro digital.
 
 Con esos cinco puntos resueltos, tu armado ya está listo para el
 [Hangar](https://comunidad.gundam.mx/hangar/): la sección de la comunidad donde se muestra la colección de cada
-quien, del primer HG al PG más trabajado. Si aún no tienes cuenta, [entra con Google](https://comunidad.gundam.mx/entrar/)
+quien, del primer HG al PG más trabajado. Si aún no tienes cuenta, [Acceso con Google](https://comunidad.gundam.mx/entrar/)
 y sube tu primera foto.

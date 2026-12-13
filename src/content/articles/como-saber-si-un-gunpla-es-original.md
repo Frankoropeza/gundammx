@@ -53,7 +53,7 @@ demasiado pequeño para aparecer en las cifras de piratería—, así que el com
 
 **En el anuncio**
 
-- Precio muy por debajo del rango esperado. En cada [ficha de kit](/kits/) publicamos cuánto debería costar en pesos.
+- Precio muy por debajo del rango esperado. En [Kits y precios](/kits/) publicamos cuánto debería costar en pesos.
 - Palabras que suelen acompañar al producto no original: réplica, estilo, no original, KO.
 - Fotos genéricas o tomadas de catálogo, sin el producto real en mano.
 - Vendedor sin historial, sin domicilio y que solo acepta transferencia.

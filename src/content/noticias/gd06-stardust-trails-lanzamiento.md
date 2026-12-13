@@ -8,7 +8,7 @@ fuente_url: https://www.gundam-gcg.com/en/products/gd06.html
 tags: [tcg, gd06, stardust-trails, gundam-zz, gundam-0083]
 ---
 
-*Stardust Trails* [GD06] es la sexta expansión del Gundam Card Game. La [ficha de Bandai para Estados Unidos](https://www.gundam-gcg.com/en/products/gd06.html) indica el **30 de octubre de 2026** y un precio de lista de **4.99 dólares** por sobre de **12 cartas**. La ficha no da una fecha ni un precio para México.
+*Stardust Trails* [GD06] es la sexta expansión del Gundam Card Game. La ficha de Bandai para Estados Unidos de [GD06](https://www.gundam-gcg.com/en/products/gd06.html) indica el **30 de octubre de 2026** y un precio de lista de **4.99 dólares** por sobre de **12 cartas**. La ficha no da una fecha ni un precio para México.
 
 ## Qué trae
 

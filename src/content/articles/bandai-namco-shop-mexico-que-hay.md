@@ -24,7 +24,7 @@ faq:
   - pregunta: '¿La Bandai Namco Shop México siempre tiene Gunpla disponible?'
     respuesta: 'No se puede asegurar. Durante esta visita había etiquetas de AGOTADO, así que la presencia de una línea o modelo en otra fecha debe confirmarse directamente con la tienda.'
   - pregunta: '¿Dónde está la Bandai Namco Shop en CDMX?'
-    respuesta: 'La tienda visitada está en Nápoles 33, colonia Juárez, Ciudad de México. Consulta su [ficha en el directorio](/tienda/bandai-namco-shop/) antes de ir para revisar la información disponible.'
+    respuesta: 'La tienda visitada está en Nápoles 33, colonia Juárez, Ciudad de México. Consulta [Bandai Namco Shop](/tienda/bandai-namco-shop/) antes de ir para revisar la información disponible.'
 referencias:
   - { titulo: 'Bandai Namco Shop México — Gunpla', url: 'https://bandainamcoshop.com.mx/collections/gunpla' }
   - { titulo: 'El Financiero — Dónde está la primera tienda oficial de Bandai Namco en CDMX', url: 'https://www.elfinanciero.com.mx/entretenimiento/2026/08/13/donde-esta-la-primera-tienda-oficial-de-bandai-namco-en-cdmx/' }
@@ -38,7 +38,7 @@ La Bandai Namco Shop de Ciudad de México no se entiende bien desde una foto de 
 
 Este recorrido parte de una visita propia el 8 de noviembre de 2026 a Nápoles 33, colonia Juárez. Registra lo que había en piso y en escaparate ese día: Gunpla, gashapon, figuras, modelos armados y señales claras de productos que no estaban disponibles. No es una garantía de existencias, horarios ni precios.
 
-Si buscas la ubicación y los datos reunidos por el sitio, empieza por la [ficha de la Bandai Namco Shop](/tienda/bandai-namco-shop/). Aquí la pregunta es otra: qué te encuentras al entrar y cómo usar esa visita para decidir qué revisar.
+Si buscas la ubicación y los datos reunidos por el sitio, empieza por [Bandai Namco Shop](/tienda/bandai-namco-shop/). Aquí la pregunta es otra: qué te encuentras al entrar y cómo usar esa visita para decidir qué revisar.
 
 ## La fachada ya marca dos áreas de interés
 
@@ -86,6 +86,6 @@ Eso no permite predecir reposiciones ni decir que una línea estará ausente en 
 
 ## Qué hacer antes de ir y al llegar
 
-Usa este recorrido como una lista breve, no como inventario. Antes de salir, revisa la [ficha del directorio](/tienda/bandai-namco-shop/) y define si buscas un grado, una figura o un diseño específico. Al llegar, compara el nombre de la caja con el anaquel, mira las etiquetas de disponibilidad y pregunta si algo marcado como agotado es justo lo que buscas.
+Usa este recorrido como una lista breve, no como inventario. Antes de salir, revisa [Bandai Namco Shop](/tienda/bandai-namco-shop/) y define si buscas un grado, una figura o un diseño específico. Al llegar, compara el nombre de la caja con el anaquel, mira las etiquetas de disponibilidad y pregunta si algo marcado como agotado es justo lo que buscas.
 
 Si vas a tu primer Gunpla, no compres por impulso frente al escaparate. Identifica primero qué implica cada grado y elige una caja que quieras armar, no sólo exhibir. Si lo que quieres es una figura terminada o un coleccionable de vitrina, verifica esa categoría antes de pagar. La tienda ofrece puntos de partida distintos; la elección depende de lo que estaba disponible en ese momento y de lo que tú esperas llevarte.

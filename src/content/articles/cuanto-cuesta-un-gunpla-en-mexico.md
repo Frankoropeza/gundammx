@@ -58,7 +58,7 @@ Que el sobreprecio sea prácticamente el mismo en todos los grados sugiere una p
 sobre el precio japonés, no un costeo grado por grado. Y eso es útil: hace el precio **predecible**.
 
 Si conoces el precio de lista en yenes, puedes estimar lo que debería costar aquí. Es exactamente lo que
-publicamos en cada [ficha de kit](/kits/): precio japonés, rango esperado en pesos y precios observados
+publicamos en [Kits y precios](/kits/): precio japonés, rango esperado en pesos y precios observados
 en tiendas mexicanas, con su fecha.
 
 ## Rangos de referencia por grado

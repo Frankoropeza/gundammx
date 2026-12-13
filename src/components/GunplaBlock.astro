@@ -22,7 +22,7 @@ const { grados, totalTiendas, totalVerificadas, guias } = Astro.props;
         <div><dd class="display text-3xl tabular">{totalVerificadas}</dd><dt class="text-xs text-ink-3">con oferta verificada</dt></div>
       </dl>
       <div class="mt-8 flex flex-wrap gap-2">
-        <a href="/gunpla/" class="btn-primary">Entrar al hub Gunpla</a>
+        <a href="/gunpla/" class="btn-primary">Hub de Gunpla</a>
         <a href="/tiendas/" class="btn-secondary">Dónde comprar en México</a>
       </div>
     </div>
@@ -49,7 +49,7 @@ const { grados, totalTiendas, totalVerificadas, guias } = Astro.props;
     <div class="lg:col-span-4">
       <div class="flex items-end justify-between gap-4">
         <h3 class="class-line">Guías del hobby</h3>
-        <a href="/articulos/categoria/comprar/" class="link text-xs shrink-0">Ver todas</a>
+        <a href="/articulos/categoria/comprar/" class="link text-xs shrink-0">Comprar Gunpla</a>
       </div>
       <ol class="mt-4 divide-y divide-line border-y border-line">
         {guias.map((g) => (

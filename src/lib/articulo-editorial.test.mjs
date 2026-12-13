@@ -51,7 +51,7 @@ test('conserva el contexto editorial del hero piloto', () => {
     aprendizajes: ['Herramientas', 'Preparación', 'Corte', 'Orden de armado'],
     acciones: [
       { texto: 'Comparar todos los grados', href: '/articulos/grados-de-gunpla/' },
-      { texto: 'Explorar Gunpla', href: '/gunpla/' },
+      { texto: 'Gunpla', href: '/gunpla/' },
     ],
   });
 
@@ -83,7 +83,7 @@ test('genera dos parrafos SEO y de continuidad para todas las categorias de arti
     keywordPrincipal: `keyword ${categoria}`,
     aprendizajes: ['Contexto inicial', 'Dato principal', 'Siguiente criterio', 'Conclusión útil'],
     acciones: [
-      { texto: 'Explorar el archivo', href: `/${categoria}/` },
+      { texto: 'Archivo', href: `/${categoria}/` },
       { texto: 'Seguir leyendo', href: `/articulos/${categoria}/` },
     ],
   }));

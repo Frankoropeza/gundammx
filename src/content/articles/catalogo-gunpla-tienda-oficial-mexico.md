@@ -44,7 +44,7 @@ Si llegas sin tener claro cómo se separan las líneas, empieza por [los grados 
 
 El recorrido documenta el anaquel de Gunpla de la tienda oficial el 8 de noviembre de 2026. Eso permite responder una pregunta concreta: qué referencias estaban visibles ese día. No permite asegurar que sigan disponibles después, que todas estén en la misma cantidad ni que aparezcan en cada reposición.
 
-Conviene usar el censo en dos pasos. Primero identifica el grado y el modelo que te interesan. Después revisa la [ficha de Bandai Namco Shop](/tienda/bandai-namco-shop/) y el [mapa para comprar Gunpla en México](/articulos/donde-comprar-gunpla-en-mexico/) antes de hacer el viaje o tomar una decisión de compra.
+Conviene usar el censo en dos pasos. Primero identifica el grado y el modelo que te interesan. Después revisa [Bandai Namco Shop](/tienda/bandai-namco-shop/) y el [mapa para comprar Gunpla en México](/articulos/donde-comprar-gunpla-en-mexico/) antes de hacer el viaje o tomar una decisión de compra.
 
 Esta fue la relación observada en los anaqueles:
 
@@ -93,4 +93,4 @@ Fuera de esos cuatro grados, el censo anotó MGEX Strike Freedom y Mega Size 1/4
 
 Empieza por elegir entre los modelos que sí aparecieron en la visita y confirma su ficha actual. Si vas por primera vez, Entry Grade y High Grade te dan una base más clara para entender el catálogo; si ya tienes experiencia, la tabla te ayuda a ubicar las referencias Real Grade y Master Grade que estaban a la vista.
 
-Después verifica que el producto sea el que buscas y que el canal de compra sea confiable. La guía para [saber si un Gunpla es original](/articulos/como-saber-si-un-gunpla-es-original/) sirve para esa revisión. El dato central de este artículo se mantiene igual: el 8 de noviembre de 2026, esas fueron las cajas visibles en el anaquel. Para cualquier compra posterior, confirma disponibilidad en la tienda.
+Después verifica que el producto sea el que buscas y que el canal de compra sea confiable. La guía [Cómo saber si un Gunpla es original](/articulos/como-saber-si-un-gunpla-es-original/) sirve para esa revisión. El dato central de este artículo se mantiene igual: el 8 de noviembre de 2026, esas fueron las cajas visibles en el anaquel. Para cualquier compra posterior, confirma disponibilidad en la tienda.

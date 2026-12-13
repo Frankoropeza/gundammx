@@ -10,7 +10,7 @@ tiendas_relacionadas: [bandai-namco-shop]
 
 La redacción visitó el 8 de noviembre de 2026 la tienda de Bandai Namco en Nápoles 33, colonia Juárez,
 y fotografió lo que había en anaquel y en vitrina. Las imágenes ya están publicadas en la
-[ficha del directorio](/tienda/bandai-namco-shop/).
+[Bandai Namco Shop](/tienda/bandai-namco-shop/).
 
 ## Qué cambia respecto al censo anterior
 

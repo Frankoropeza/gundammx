@@ -37,7 +37,7 @@ El **test fit en Gunpla** es un montaje provisional. Sirve para comprobar orient
 
 En un armado directo sin pintura quizá no necesites desmontar nada. Esta técnica cobra valor cuando eliminarás costuras, pintarás por separado o sospechas que un encaje puede dañar el acabado.
 Para reducir la necesidad de corregir un ensamble, empieza con el método para
-[leer el manual y organizar runners](/articulos/como-leer-manual-gunpla-y-organizar-runners/) antes de cortar.
+Consulta [Cómo leer un manual de Gunpla y organizar los runners](/articulos/como-leer-manual-gunpla-y-organizar-runners/) antes de cortar.
 
 ## Qué debes comprobar antes de unir
 

@@ -41,7 +41,7 @@ imagen_credito: cc-art-the-gundam-base-mexico
 ---
 
 > **Nota de vigencia.** Actualizado el **28 de septiembre de 2026**. Los datos de la tienda de la colonia Juárez
-> vienen de su [ficha verificada del directorio](/tienda/bandai-namco-shop/), que se revisa por separado.
+> vienen de [Bandai Namco Shop](/tienda/bandai-namco-shop/), que se revisa por separado.
 
 **No hay una Gundam Base abierta en México.** La que hubo fue una tienda temporal en Polanco que cerró el 16 de
 noviembre de 2025. Lo que existe hoy es la **tienda oficial permanente de Bandai Namco en Nápoles 33, colonia

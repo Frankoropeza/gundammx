@@ -122,6 +122,6 @@ Dos advertencias honestas: no existe adaptación animada, y no cuenta con una ed
 
 Wing pertenece a la línea temporal **After Colony**, que es independiente. No conecta con el Universal Century ni con ninguna otra serie: no hay continuación que ver dentro de su propio universo más allá de Endless Waltz.
 
-Eso significa que la siguiente serie que elijas no depende de la cronología, sino de lo que te haya gustado de Wing. Si lo que te atrapó fue el conflicto político, hay caminos claros; si fueron las máquinas, otros. Para elegir con criterio en lugar de al azar, [el orden general para ver Gundam](/articulos/en-que-orden-ver-gundam/) explica cómo se organiza la franquicia completa, y la [ficha de la serie](/series/gundam-wing/) reúne los datos de producción de Wing en un solo lugar.
+Eso significa que la siguiente serie que elijas no depende de la cronología, sino de lo que te haya gustado de Wing. Si lo que te atrapó fue el conflicto político, hay caminos claros; si fueron las máquinas, otros. Para elegir con criterio en lugar de al azar, [el orden general para ver Gundam](/articulos/en-que-orden-ver-gundam/) explica cómo se organiza la franquicia completa, y [Gundam Wing](/series/gundam-wing/) reúne los datos de producción de Wing en un solo lugar.
 
 Si lo que necesitas es saber en qué plataforma está disponible cada una hoy, eso cambia de un mes a otro y conviene revisarlo en [dónde ver Gundam en México](/articulos/donde-ver-gundam-en-mexico/), que se mantiene actualizado.

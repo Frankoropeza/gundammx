@@ -171,7 +171,7 @@ const schemas = [
                     </dl>
                   )}
                   {s.lat && s.lng && (
-                    <a href={`https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lng}`} class="link mt-3 inline-block text-sm" rel="noopener" target="_blank">Abrir en mapas</a>
+                    <a href={`https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lng}`} class="link mt-3 inline-block text-sm" rel="noopener" target="_blank">Google Maps</a>
                   )}
                 </li>
               ))}
@@ -230,7 +230,7 @@ const schemas = [
       <RelatedListings
         tiendas={relacionadas}
         titulo={principal ? `Más tiendas en ${principal.ciudad}` : 'Otras tiendas con envío nacional'}
-        verTodo={principal ? { texto: `Ver ${nombreEstado(principal.estado)}`, href: `/tiendas/${principal.estado}/` } : { texto: 'Ver todas', href: '/tiendas/en-linea/' }}
+        verTodo={principal ? { texto: `Tiendas Gundam en ${nombreEstado(principal.estado)}`, href: `/tiendas/${principal.estado}/` } : { texto: 'Tiendas con envío nacional', href: '/tiendas/en-linea/' }}
       />
     </div>
   </div>
