@@ -83,7 +83,7 @@ Empieza a pulverizar antes de entrar a la pieza. Cruza con velocidad constante y
 
 ![Aerosol sin marca cruzando una fila de placas genéricas con una pasada lateral uniforme.](../../assets/guia-como-pintar-gunpla-con-aerosol-proceso.webp)
 
-*Imagen ilustrativa: distancia y condiciones deben ajustarse al producto real.*
+*Distancia y condiciones deben ajustarse al producto real.*
 
 Una niebla inicial mejora control. Después construye color con capas finas. Respeta intervalos; una capa nueva sobre base inestable puede cuartear.
 
@@ -170,7 +170,7 @@ Limpia boquilla como indique la lata. No perfores ni quemes envases. Gestiona re
 
 ![Piezas genéricas con color uniforme y líneas definidas, colocadas a curar en soportes.](../../assets/guia-como-pintar-gunpla-con-aerosol-resultado.webp)
 
-*Imagen ilustrativa: acabado en módulos plásticos genéricos.*
+*Acabado en módulos plásticos genéricos.*
 
 Inspecciona con luz lateral. La superficie debe ser uniforme, sin zonas húmedas, polvo suelto o pérdida de detalle. Deja curar antes de panel lining, calcas y [top coat](/articulos/como-aplicar-top-coat-gunpla/).
 

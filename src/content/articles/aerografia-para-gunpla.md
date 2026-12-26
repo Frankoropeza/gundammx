@@ -111,7 +111,7 @@ no se corrige atomizando más color; queda enterrada y reaparece con la luz late
 
 ![Patrón de puntos a línea ancha probado en una tarjeta antes de pintar piezas genéricas.](../../assets/guia-aerografia-para-gunpla-proceso.webp)
 
-*Imagen ilustrativa: patrón genérico; la configuración real depende del sistema.*
+*Patrón genérico; la configuración real depende del sistema.*
 
 ## Leer la tarjeta de prueba
 
@@ -204,7 +204,7 @@ Deja curar en un área protegida y ventilada conforme al sistema. No limpies agr
 
 ![Placas genéricas con degradado uniforme y color sólido, sin textura ni escurridos.](../../assets/guia-aerografia-para-gunpla-resultado.webp)
 
-*Imagen ilustrativa: ejercicios de control sobre placas sin marca.*
+*Ejercicios de control sobre placas sin marca.*
 
 Practica puntos, líneas y cobertura antes del kit. Documenta presión, mezcla, distancia y capas. Integra después [enmascarado](/articulos/como-enmascarar-gunpla/), panel lining y top coat compatibles.
 

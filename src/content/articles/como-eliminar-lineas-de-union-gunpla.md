@@ -65,7 +65,7 @@ Une las mitades y deja una abertura mínima accesible. Deposita poco cemento; pe
 
 ![Pincel fino tocando una costura preajustada mientras una pinza protegida mantiene alineación.](../../assets/guia-como-eliminar-lineas-de-union-gunpla-proceso.webp)
 
-*Imagen ilustrativa sobre piezas genéricas; sigue las instrucciones del cemento real.*
+*Sobre piezas genéricas; sigue las instrucciones del cemento real.*
 
 No exprimas todo el material ni limpies el cordón húmedo con el dedo. Puedes crear una depresión o extender plástico blando. Retira sólo un exceso peligroso con el método indicado y deja la unión inmóvil.
 
@@ -109,7 +109,7 @@ Una capa fina de primer de inspección revela sombra, poros y rayones. No la use
 
 ![Pieza genérica ya nivelada bajo luz lateral, con costura invisible y panel recuperado.](../../assets/guia-como-eliminar-lineas-de-union-gunpla-resultado.webp)
 
-*Imagen ilustrativa: resultado técnico en una pieza sin identidad comercial.*
+*Resultado técnico en una pieza sin identidad comercial.*
 
 ### Revisar el módulo ya ensamblado
 

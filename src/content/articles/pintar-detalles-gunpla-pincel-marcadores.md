@@ -67,7 +67,7 @@ La pintura debe fluir sin inundar. La dilución depende del producto; sigue fabr
 
 ![Pincel descargado aplicando una capa fina dentro de un detalle rectangular genérico.](../../assets/guia-pintar-detalles-gunpla-pincel-marcadores-proceso.webp)
 
-*Imagen ilustrativa: pieza y colores genéricos; sigue la ficha de la pintura.*
+*Pieza y colores genéricos; sigue la ficha de la pintura.*
 
 Dos capas delgadas suelen conservar más detalle que una gruesa. No persigas opacidad total si el pigmento todavía está húmedo.
 
@@ -122,7 +122,7 @@ Coloca la pieza bajo cubierta contra polvo, con ventilación conforme al product
 
 ![Pieza genérica terminada con pistones metálicos y sensor coloreado, con bordes limpios.](../../assets/guia-pintar-detalles-gunpla-pincel-marcadores-resultado.webp)
 
-*Imagen ilustrativa: resultado sobre un subensamble mecánico genérico.*
+*Resultado sobre un subensamble mecánico genérico.*
 
 ## Seguridad
 

@@ -34,11 +34,7 @@ if (!c) throw new Error(`Falta el crédito de la imagen "${id}" en src/config/cr
     />
     <span aria-hidden="true" class="franja-gundam franja-gundam-fina absolute inset-x-0 bottom-0"></span>
   </div>
-  {c.tipo === 'ia' ? (
-    <figcaption class="mt-2 rotulo text-ink-3">
-      Imagen ilustrativa · <a href="/creditos/#imagenes-generadas" class="link-quiet">generada con IA</a>
-    </figcaption>
-  ) : c.tipo === 'propia' ? (
+  {c.tipo === 'ia' ? null : c.tipo === 'propia' ? (
     <figcaption class="mt-2 rotulo text-ink-3">
       <a href="/creditos/#fotografia-propia" class="link-quiet">Fotografía · GUNDAMMX</a>
     </figcaption>

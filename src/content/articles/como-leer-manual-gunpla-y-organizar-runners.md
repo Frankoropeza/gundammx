@@ -67,7 +67,7 @@ No abras todas las bolsas y mezcles los marcos. Coloca el manual en una zona sec
 
 ![Runners genéricos ordenados por letra alrededor de un manual abierto.](../../assets/guia-como-leer-manual-gunpla-y-organizar-runners-proceso.webp)
 
-*Imagen ilustrativa: organización de una mesa de armado; no reproduce un manual ni un kit específico.*
+*Organización de una mesa de armado; no reproduce un manual ni un kit específico.*
 
 ## Cómo seguir un paso sin perder la trazabilidad
 
@@ -105,7 +105,7 @@ Al terminar cabeza, torso o extremidad, no avances de inmediato. Comprueba que l
 
 ![Subensambles genéricos colocados en charolas separadas y revisados contra el manual.](../../assets/guia-como-leer-manual-gunpla-y-organizar-runners-resultado.webp)
 
-*Imagen ilustrativa: control de piezas por módulo; la geometría no corresponde a un modelo comercial.*
+*Control de piezas por módulo; la geometría no corresponde a un modelo comercial.*
 
 Usa esta lista antes de cerrar un módulo:
 

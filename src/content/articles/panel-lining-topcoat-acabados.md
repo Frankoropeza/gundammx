@@ -69,7 +69,7 @@ Decide qué zonas deben seguir móviles, cuáles tendrán costura eliminada y cu
 
 ![Módulos genéricos etiquetados para lijado, pintura, calcas y montaje final.](../../assets/guia-panel-lining-topcoat-acabados-proceso.webp)
 
-*Imagen ilustrativa: planificación sobre piezas genéricas; no sustituye el manual ni las fichas de producto.*
+*Planificación sobre piezas genéricas; no sustituye el manual ni las fichas de producto.*
 
 ## Preparación mecánica
 
@@ -132,7 +132,7 @@ No pulverices en una habitación habitada, cerca de llamas, mascotas o alimentos
 
 ![Piezas genéricas acabadas en mate, satinado y brillante bajo una luz de inspección.](../../assets/guia-panel-lining-topcoat-acabados-resultado.webp)
 
-*Imagen ilustrativa: comparación de brillos sobre placas genéricas sin identificación comercial.*
+*Comparación de brillos sobre placas genéricas sin identificación comercial.*
 
 Antes de montar:
 

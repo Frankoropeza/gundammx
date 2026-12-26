@@ -81,7 +81,7 @@ Empieza la pasada antes de la pieza y termina después. Mantén distancia y velo
 
 ![Pasada fina de primer gris sobre una placa genérica sostenida con clip en cabina.](../../assets/guia-imprimacion-para-gunpla-proceso.webp)
 
-*Imagen ilustrativa: consulta distancia y tiempos del producto real.*
+*Consulta distancia y tiempos del producto real.*
 
 No busques opacidad absoluta en una pasada. El primer acumulado suaviza aristas y tapa paneles. Si la textura es seca, ajusta atomización en la muestra.
 
@@ -161,7 +161,7 @@ Limpia la zona antes de iniciar y permite que el polvo se asiente. Usa ropa que 
 
 ![Pieza genérica imprimada uniformemente junto a otra con costura revelada para corrección.](../../assets/guia-imprimacion-para-gunpla-resultado.webp)
 
-*Imagen ilustrativa: primer usado como control de calidad en placas genéricas.*
+*Primer usado como control de calidad en placas genéricas.*
 
 La pieza está lista cuando el acabado es fino, las líneas siguen visibles, no hay polvo suelto y las reparaciones desaparecen bajo luz lateral. Deja curar según fabricante antes de [pintar a mano](/articulos/como-pintar-un-gunpla-a-mano/), con [aerosol](/articulos/como-pintar-gunpla-con-aerosol/) o [aerógrafo](/articulos/aerografia-para-gunpla/).
 

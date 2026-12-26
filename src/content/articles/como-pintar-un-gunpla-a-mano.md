@@ -79,7 +79,7 @@ Humedece según pintura, retira exceso, carga sólo parte de las cerdas y descar
 
 ![Pincel plano extendiendo una película delgada y uniforme sobre una placa genérica.](../../assets/guia-como-pintar-un-gunpla-a-mano-proceso.webp)
 
-*Imagen ilustrativa: la dilución y secado dependen de la pintura real.*
+*La dilución y secado dependen de la pintura real.*
 
 Tres capas finas pueden mostrar menos marcas que una gruesa. Si el primer todavía se transparenta, no significa fracaso; construye cobertura.
 
@@ -167,7 +167,7 @@ Cuando debas retocar, delimita la reparación por aristas o paneles naturales. F
 
 ![Placa genérica pintada a pincel con color uniforme y líneas de panel aún definidas.](../../assets/guia-como-pintar-un-gunpla-a-mano-resultado.webp)
 
-*Imagen ilustrativa: acabado manual sobre una pieza genérica.*
+*Acabado manual sobre una pieza genérica.*
 
 Deja curar antes de panel lining, calcas o top coat. Prueba cada capa sobre muestra. El pincel no necesita imitar exactamente al aerógrafo: puede producir un acabado controlado y durable si la película es fina y coherente.
 

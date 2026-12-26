@@ -66,7 +66,7 @@ Haz un inventario visual antes de cortar. Identifica las letras de los runners y
 
 ![Mesa clara con manual abierto, runners genéricos y herramientas separadas por zona.](../../assets/guia-como-armar-tu-primer-gunpla-proceso.webp)
 
-*Imagen ilustrativa: la escena usa piezas genéricas y no sustituye el manual incluido con cada kit.*
+*La escena usa piezas genéricas y no sustituye el manual incluido con cada kit.*
 
 ## El corte, que es todo el oficio
 
@@ -163,7 +163,7 @@ Cuando termines, revisa los runners bajo luz lateral, confirma que no quede ning
 
 ![Modelo genérico terminado junto a runners vacíos y una lista de control.](../../assets/guia-como-armar-tu-primer-gunpla-resultado.webp)
 
-*Imagen ilustrativa: modelo plástico genérico sin identidad comercial; el manual de tu kit define el ensamble real.*
+*Modelo plástico genérico sin identidad comercial; el manual de tu kit define el ensamble real.*
 
 Para posar, abre los pies, equilibra el centro de masa y ajusta cada articulación cerca de su eje. No fuerces una postura sólo porque aparece en una ilustración. Si una pieza se suelta, revisa primero que esté completamente ensamblada antes de intentar apretarla o modificarla.
 

@@ -82,7 +82,7 @@ Corta una marca dejando margen de papel, no de película. Sumérgela o humedéce
 
 ![Waterslide genérica deslizándose desde el papel hacia una placa plástica con ayuda de un pincel.](../../assets/guia-calcomanias-gunpla-stickers-waterslides-proceso.webp)
 
-*Imagen ilustrativa: proceso con señalización genérica, sin emblemas ni marcas comerciales.*
+*Proceso con señalización genérica, sin emblemas ni marcas comerciales.*
 
 No arrastres una calca que ya empezó a fijarse. Rehidrata según el sistema y espera. Si se dobla sobre sí misma, utiliza agua y dos pinceles; tirar de una esquina puede desgarrarla.
 
@@ -112,7 +112,7 @@ El silvering aparece cuando aire queda bajo una película transparente. La preve
 
 ![Placa genérica con una waterslide bien asentada comparada con otra que muestra aire bajo la película.](../../assets/guia-calcomanias-gunpla-stickers-waterslides-resultado.webp)
 
-*Imagen ilustrativa: diagnóstico de silvering sobre placas genéricas.*
+*Diagnóstico de silvering sobre placas genéricas.*
 
 Recortar exceso de película puede reducir bordes, pero aumenta el riesgo de dañar la impresión. Usa hoja nueva y trabaja sobre tapete, nunca sobre la pieza. En stickers, el borde forma parte del material; un top coat compatible puede reducir la diferencia de brillo, no el espesor físico.
 

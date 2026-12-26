@@ -69,7 +69,7 @@ Apoya los antebrazos, orienta el gate para verlo de perfil y mantén dedos fuera
 
 ![Secuencia macro de un primer corte alejado y un segundo corte junto a una pieza genérica.](../../assets/guia-como-cortar-piezas-y-eliminar-nub-marks-proceso.webp)
 
-*Imagen ilustrativa: técnica de corte sobre una pieza genérica; no muestra componentes de un kit comercial.*
+*Técnica de corte sobre una pieza genérica; no muestra componentes de un kit comercial.*
 
 No intentes obtener una superficie terminada de una sola presión. Un corte absolutamente al ras puede arrancar material por debajo del nivel de la pieza. Un sobrante diminuto se corrige; un cráter exige relleno y pintura.
 
@@ -114,7 +114,7 @@ Las piezas transparentes muestran cualquier rayón. Haz cortes más alejados, re
 
 ![Pieza genérica con el gate limpio comparada bajo luz lateral con otra que conserva un nub.](../../assets/guia-como-cortar-piezas-y-eliminar-nub-marks-resultado.webp)
 
-*Imagen ilustrativa: comparación de acabado; el color y la pieza son genéricos.*
+*Comparación de acabado; el color y la pieza son genéricos.*
 
 Revisa el punto desde tres ángulos y pasa la yema del dedo sin presionar. Una sombra indica altura; una depresión indica que retiraste demasiado. Antes de ensamblar, elimina residuos que puedan quedar atrapados entre dos piezas.
 

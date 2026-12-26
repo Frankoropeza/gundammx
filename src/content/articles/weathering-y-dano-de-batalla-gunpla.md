@@ -85,7 +85,7 @@ que la muestra debe tener el mismo acabado que el modelo.
 
 ![Esponja casi seca aplicando desconchones mínimos en el borde de una placa genérica.](../../assets/guia-weathering-y-dano-de-batalla-gunpla-proceso.webp)
 
-*Imagen ilustrativa: desgaste genérico, sin replicar un modelo comercial.*
+*Desgaste genérico, sin replicar un modelo comercial.*
 
 Evalúa después de cada etapa con luz neutra y a distancia. Un efecto húmedo puede verse más oscuro; no añadas la
 siguiente capa para corregirlo antes de que se estabilice. Fotografía con la misma exposición para comparar progreso.
@@ -144,7 +144,7 @@ delgada puede propagarse al mover el modelo. Recupera líneas cercanas con la gu
 
 ![Placa genérica con weathering localizado y otra sobresaturada para comparación.](../../assets/guia-weathering-y-dano-de-batalla-gunpla-resultado.webp)
 
-*Imagen ilustrativa: comparación de jerarquía y exceso en piezas genéricas.*
+*Comparación de jerarquía y exceso en piezas genéricas.*
 
 ## Diagnóstico
 

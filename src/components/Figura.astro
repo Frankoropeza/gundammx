@@ -24,11 +24,7 @@ if (credito && !c) throw new Error(`Falta el crédito de la imagen "${credito}" 
   ? (
     <figure>
       <Image src={src} alt={alt || c?.alt || ''} width={ancho} height={alto} widths={widths} sizes={sizes} format={salida} class:list={['w-full border border-line object-cover', ratio, cls]} loading={prioridad ? 'eager' : 'lazy'} fetchpriority={prioridad ? 'high' : undefined} decoding="async" />
-      {c?.tipo === 'ia' ? (
-        <figcaption class="mt-2 rotulo text-ink-3">
-          Imagen ilustrativa · <a href="/creditos/#imagenes-generadas" class="link-quiet">generada con IA</a>
-        </figcaption>
-      ) : c?.tipo === 'propia' ? (
+      {c?.tipo === 'ia' ? null : c?.tipo === 'propia' ? (
         <figcaption class="mt-2 rotulo text-ink-3">
           <a href="/creditos/#fotografia-propia" class="link-quiet">Fotografía · GUNDAMMX</a>
         </figcaption>

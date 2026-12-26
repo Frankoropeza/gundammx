@@ -74,7 +74,7 @@ la medida original.
 
 ![Herramienta suave sellando el borde de cinta en una curva de plástico genérica.](../../assets/guia-como-enmascarar-gunpla-proceso.webp)
 
-*Imagen ilustrativa: muestra una separación genérica sin esquema de color comercial.*
+*Muestra una separación genérica sin esquema de color comercial.*
 
 No estires cinta común para obligarla a seguir una curva: intentará recuperar forma y abrirá el borde.
 
@@ -96,7 +96,7 @@ Sigue el momento recomendado. Levanta una esquina y tira lentamente sobre la pro
 
 ![Placa genérica con una separación de color recta y otra muestra con filtración visible.](../../assets/guia-como-enmascarar-gunpla-resultado.webp)
 
-*Imagen ilustrativa: comparación de borde limpio y filtración sobre placas genéricas.*
+*Comparación de borde limpio y filtración sobre placas genéricas.*
 
 No toques la nueva capa durante el retiro. Sostén la pieza por una zona protegida.
 

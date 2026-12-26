@@ -76,7 +76,7 @@ El ancho del soporte debe ser mayor que el nub cuando sea posible. Así la refer
 
 ![Bloque de lijado trabajando en línea recta sobre una superficie plástica plana y genérica.](../../assets/guia-como-lijar-y-pulir-gunpla-proceso.webp)
 
-*Imagen ilustrativa: la pieza es genérica y muestra postura y dirección, no un componente comercial.*
+*La pieza es genérica y muestra postura y dirección, no un componente comercial.*
 
 Presionar más no acelera de manera útil. La presión concentra el desgaste, calienta la zona y deforma detalles. Deja que el abrasivo corte; si ya no corta, límpialo o reemplázalo.
 
@@ -108,7 +108,7 @@ Si el kit se exhibirá sin pintura, igualar el brillo es parte del trabajo. Desp
 
 ![Comparación bajo luz lateral entre una zona con rayones gruesos y otra refinada y pulida.](../../assets/guia-como-lijar-y-pulir-gunpla-resultado.webp)
 
-*Imagen ilustrativa: comparación técnica sobre plástico genérico sin marca.*
+*Comparación técnica sobre plástico genérico sin marca.*
 
 Una zona muy brillante también puede ser un problema si el resto de la pieza es satinado. En ese caso detente antes del pulido extremo o unifica al final con [top coat](/articulos/como-aplicar-top-coat-gunpla/). Si pintarás el kit, la prioridad es una superficie uniforme y libre de rayones profundos, no un brillo espejo.
 

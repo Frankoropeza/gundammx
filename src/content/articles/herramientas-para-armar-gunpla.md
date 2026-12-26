@@ -45,7 +45,7 @@ Esta lista está ordenada por el momento en que cada cosa empieza a hacer falta.
 
 ![Herramientas genéricas agrupadas en corte, limpieza, montaje y acabado.](../../assets/guia-herramientas-para-armar-gunpla-proceso.webp)
 
-*Imagen ilustrativa: herramientas sin marca para explicar funciones; verifica las instrucciones del fabricante de cada producto.*
+*Herramientas sin marca para explicar funciones; verifica las instrucciones del fabricante de cada producto.*
 
 ## El mínimo indispensable
 
@@ -158,7 +158,7 @@ Desconfía de afirmaciones absolutas como “no deja ninguna marca” o “sirve
 
 ![Mesa compacta con el conjunto mínimo y, aparte, herramientas avanzadas aún guardadas.](../../assets/guia-herramientas-para-armar-gunpla-resultado.webp)
 
-*Imagen ilustrativa: comparación entre equipo básico y avanzado, sin marcas ni productos identificables.*
+*Comparación entre equipo básico y avanzado, sin marcas ni productos identificables.*
 
 ## Lista mínima para distintos objetivos
 

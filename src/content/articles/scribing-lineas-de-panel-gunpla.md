@@ -99,7 +99,7 @@ mientras sigue colocada. Mover y volver a pegar cinta reduce la posibilidad de r
 
 ![Scriber realizando una primera pasada ligera contra cinta guía en una placa genérica.](../../assets/guia-scribing-lineas-de-panel-gunpla-proceso.webp)
 
-*Imagen ilustrativa: técnica sobre placa genérica; usa protección ocular y control de filo.*
+*Técnica sobre placa genérica; usa protección ocular y control de filo.*
 
 ## Elegir guía y herramienta
 
@@ -186,7 +186,7 @@ Empuja o tira según el diseño de la herramienta, siempre lejos de dedos. Sujet
 
 ![Placa genérica con líneas nuevas limpias, simétricas y panel lining gris de prueba.](../../assets/guia-scribing-lineas-de-panel-gunpla-resultado.webp)
 
-*Imagen ilustrativa: diseño de panel original y genérico.*
+*Diseño de panel original y genérico.*
 
 Revisa con primer de inspección. La línea debe mantener ancho y profundidad, sin ondas ni rebaba. Recupera también paneles borrados al [eliminar costuras](/articulos/como-eliminar-lineas-de-union-gunpla/).
 

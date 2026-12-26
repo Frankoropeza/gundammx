@@ -72,7 +72,7 @@ Una alternativa conservadora es no llevar el pin al fondo. Inserta lo suficiente
 
 ![Manos alineando dos piezas genéricas sin llevar los pines completamente al fondo.](../../assets/guia-test-fit-y-desmontaje-de-gunpla-proceso.webp)
 
-*Imagen ilustrativa: demostración con geometría genérica, no con piezas de un kit específico.*
+*Demostración con geometría genérica, no con piezas de un kit específico.*
 
 No pruebes una articulación sujetando antenas, placas delgadas o paneles decorativos. Toma el conjunto cerca del eje para que la fuerza no atraviese piezas frágiles.
 
@@ -95,7 +95,7 @@ Empieza en la unión más accesible y lejos de detalles. Inserta la cuña apenas
 
 ![Dos cuñas plásticas distribuyendo la apertura alrededor de una pieza genérica.](../../assets/guia-test-fit-y-desmontaje-de-gunpla-resultado.webp)
 
-*Imagen ilustrativa: desmontaje controlado en una pieza genérica sin logotipos.*
+*Desmontaje controlado en una pieza genérica sin logotipos.*
 
 Cuando una zona no se mueve, no aumentes la palanca. Cierra ligeramente las otras áreas y revisa si existe una pestaña escondida. A veces la pieza debe deslizarse antes de separarse.
 

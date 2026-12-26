@@ -74,7 +74,7 @@ Un criterio útil es que la línea acompañe la geometría sin convertirse en el
 
 ![Punta fina recorriendo una ranura de una placa genérica y un cotonete limpiando el borde.](../../assets/guia-panel-lining-gunpla-proceso.webp)
 
-*Imagen ilustrativa: demuestra posición y limpieza sobre plástico genérico, no un producto específico.*
+*Demuestra posición y limpieza sobre plástico genérico, no un producto específico.*
 
 No presiones para ensanchar la línea. Si la punta no entra, el detalle puede necesitar limpieza o scribing; forzar el marcador sólo mancha la superficie.
 
@@ -107,7 +107,7 @@ Para zonas pequeñas, una punta de espuma o hisopo compacto da control. No utili
 
 ![Placa genérica terminada con líneas grises limpias junto a una muestra demasiado saturada.](../../assets/guia-panel-lining-gunpla-resultado.webp)
 
-*Imagen ilustrativa: comparación de intensidad y limpieza en piezas genéricas.*
+*Comparación de intensidad y limpieza en piezas genéricas.*
 
 ## Precio observado y alternativas
 

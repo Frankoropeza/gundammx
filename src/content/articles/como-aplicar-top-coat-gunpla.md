@@ -99,7 +99,7 @@ Para aerógrafo, utiliza el producto y dilución indicados, presión comprobada 
 
 ![Pasada de aerosol cruzando una placa genérica dentro de una cabina con extracción.](../../assets/guia-como-aplicar-top-coat-gunpla-proceso.webp)
 
-*Imagen ilustrativa: muestra la trayectoria; consulta distancia y condiciones del producto real.*
+*Muestra la trayectoria; consulta distancia y condiciones del producto real.*
 
 Una pasada lenta y cercana deposita demasiado material. Una muy lejana puede secarse antes de llegar y dejar textura áspera. Ajusta en la muestra, no sobre el kit.
 
@@ -115,7 +115,7 @@ Coloca los módulos sin que se toquen. Evita probar con el dedo una zona visible
 
 ![Tres placas genéricas terminadas en mate, satinado y brillante, sin polvo ni escurridos.](../../assets/guia-como-aplicar-top-coat-gunpla-resultado.webp)
 
-*Imagen ilustrativa: comparación visual de brillos sobre piezas genéricas.*
+*Comparación visual de brillos sobre piezas genéricas.*
 
 Antes del montaje, retira enmascarado lentamente y revisa que ninguna película conecte una pieza móvil con otra. Si existe un borde elevado, no lo arranques: corta o nivela según el material ya curado.
 

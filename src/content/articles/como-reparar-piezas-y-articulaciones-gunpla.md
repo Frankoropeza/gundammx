@@ -82,7 +82,7 @@ Un pin estructural puede reforzarse perforando ambas mitades en el mismo eje e i
 
 ![Dos fragmentos genéricos alineados con perforaciones piloto y una varilla de refuerzo.](../../assets/guia-como-reparar-piezas-y-articulaciones-gunpla-proceso.webp)
 
-*Imagen ilustrativa: reparación genérica; diámetro, adhesivo y material deben calcularse para la pieza real.*
+*Reparación genérica; diámetro, adhesivo y material deben calcularse para la pieza real.*
 
 1. Marca el centro en ambas caras.
 2. Haz guía con herramienta manual.
@@ -126,7 +126,7 @@ Tras curar, elimina exceso, rellena huecos y lija conservando forma. Una reparac
 
 ![Pieza genérica reparada, nivelada y sometida a una prueba suave de alineación.](../../assets/guia-como-reparar-piezas-y-articulaciones-gunpla-resultado.webp)
 
-*Imagen ilustrativa: comprobación de geometría, no garantía de resistencia.*
+*Comprobación de geometría, no garantía de resistencia.*
 
 ### Probar la reparación por etapas
 

@@ -61,6 +61,5 @@ test('las veinte guias cumplen el contrato editorial y SEO', async () => {
       await access(path.resolve(DIRECTORIO, imagen[1]));
     }
     assert.match(cuerpo, /^1\. /m, `${archivo}: falta un procedimiento numerado`);
-    assert.match(cuerpo, /Imagen ilustrativa/m, `${archivo}: falta declarar el carácter ilustrativo`);
   }
 });
