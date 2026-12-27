@@ -946,7 +946,7 @@ export const CREDITOS: Record<string, CreditoImagen> = {
     alt: "Model kit del Strike Freedom Gundam en exhibición.",
   },
   'cc-ms-zgmf-x42s-destiny-gundam': {
-    titulo: "Metal Robot Tamashii ZGMF-X42S Destiny Gundam",
+    titulo: "Metal Robot Tamashii ZGMF-X42S Destiny Gundam (recortada)",
     autor: "debris2019",
     licencia: "CC BY-SA 2.0",
     licenciaUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
@@ -970,7 +970,7 @@ export const CREDITOS: Record<string, CreditoImagen> = {
     alt: "Gundam F91, protagonista de la película, exhibido en Anime Expo 2013.",
   },
   'cc-ser-gundam-seed-destiny': {
-    titulo: "Metal Robot Tamashii ZGMF-X42S Destiny Gundam",
+    titulo: "Metal Robot Tamashii ZGMF-X42S Destiny Gundam (recortada)",
     autor: "debris2019",
     licencia: "CC BY-SA 2.0",
     licenciaUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
