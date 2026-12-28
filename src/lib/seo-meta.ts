@@ -1,5 +1,5 @@
 const MIN_DESCRIPCION = 140;
-const MAX_DESCRIPCION = 165;
+const MAX_DESCRIPCION = 160;
 
 export function tituloConMarca(titulo: string, marca: string, maximo = 60) {
   const base = titulo.trim();

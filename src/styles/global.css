@@ -83,6 +83,9 @@
      Una tabla ancha o una URL larga podía ensanchar la columna y toda la página.
      :where() conserva especificidad 0 para que las utilidades min-w-* prevalezcan. */
   :where(.grid) > * { min-width: 0; }
+  /* `hidden` manda sobre el display de .card o .tag: sin esto, los filtros del
+     directorio contaban bien pero dejaban a la vista las tarjetas descartadas. */
+  [hidden]:not([hidden='until-found']) { display: none !important; }
   html, body { overflow-x: clip; }
   h1, h2, h3, .display { overflow-wrap: break-word; }
   /* dd suele ir en filas flex (correo, URL): anywhere reduce su min-content y evita desbordes */
@@ -106,7 +109,7 @@
 @layer components {
   .grid-page { @apply w-full px-5 sm:px-8 lg:px-12 xl:px-16; }
 
-  .eyebrow { @apply font-mono text-xs uppercase tracking-[0.14em] text-ink-2; }
+  .eyebrow { @apply font-mono text-xs uppercase tracking-[0.06em] text-ink-2; }
   /* Titulares: Archivo ensanchada. Masa de placa, no de serifa editorial. */
   .display {
     @apply font-display text-ink;
@@ -154,7 +157,8 @@
   .prose-ed > * + * { @apply mt-5; }
   .prose-ed h2 { @apply display mt-12 text-2xl md:text-3xl; }
   .prose-ed h3 { @apply mt-9 font-sans text-lg font-semibold; }
-  .prose-ed a { @apply link; }
+  /* Los botones dentro de la prosa conservan su propio color de texto. */
+  .prose-ed a:not(.btn-primary, .btn-secondary, .btn-ghost) { @apply link; }
   .prose-ed a { overflow-wrap: anywhere; }
   .prose-ed ul { @apply list-disc space-y-2 pl-6; }
   .prose-ed ol { @apply list-decimal space-y-2 pl-6; }
@@ -175,7 +179,9 @@
   .prose-ed-ancha table { width: 100%; }
 
   @media (max-width: 767px) {
-    .prose-ed table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .prose-ed .tabla-desliza { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .prose-ed .tabla-desliza table { width: max-content; min-width: 100%; }
+    .prose-ed .tabla-desliza :is(th, td) { max-width: 16rem; }
     .tag { min-height: 2.25rem; }
     .rail-movil {
       display: flex;
@@ -214,14 +220,14 @@
 @layer components {
   /* Rótulo técnico monoespaciado: metadatos, créditos, etiquetas de dato.
      Una sola definición en vez de repetir la cadena de utilidades en cada componente. */
-  .rotulo { @apply font-mono text-[11px] uppercase tracking-[0.14em]; }
+  .rotulo { @apply font-mono text-xs uppercase tracking-[0.06em]; }
 
   /* Código de archivo: etiqueta técnica monoespaciada */
-  .archive-code { @apply inline-flex max-w-full flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3; }
+  .archive-code { @apply inline-flex max-w-full flex-wrap items-center gap-x-2 gap-y-1 font-mono text-xs uppercase tracking-[0.06em] text-ink-3; }
   .archive-code::before { content: ''; @apply inline-block h-px w-4 bg-brand; }
 
   /* Línea de clasificación: separador con etiqueta */
-  .class-line { @apply flex items-center gap-4 font-mono text-[11px] uppercase tracking-[0.14em] text-ink-3; }
+  .class-line { @apply flex items-center gap-4 font-mono text-xs uppercase tracking-[0.06em] text-ink-3; }
   .class-line::after { content: ''; @apply h-px flex-1 bg-line; }
 
   /* Énfasis en párrafos de contexto */
@@ -271,10 +277,9 @@
 }
 
 @layer components {
-  /* Móvil: los rótulos mono suben a 12 px y cierran el tracking para leerse sin esfuerzo.
-     Desde 640 px conservan la medida editorial de 11 px. */
+  /* Móvil: los rótulos mono cierran el tracking para no partirse en pantallas angostas. */
   @media (max-width: 639px) {
-    .rotulo, .class-line, .archive-code { font-size: 0.75rem; letter-spacing: 0.1em; }
+    .rotulo, .class-line, .archive-code { letter-spacing: 0.04em; }
   }
 
   /* Fila deslizable (móvil): convierte una lista de tags que se envuelve en una sola fila

@@ -5,7 +5,7 @@ const { titulo = 'Relacionado', items } = Astro.props;
 {items.length > 0 && (
   <section aria-label={titulo} class="border-t border-line pt-8">
     <h2 class="class-line">{titulo}</h2>
-    <ul class="mt-5 grid gap-px sm:grid-cols-2 lg:grid-cols-3">
+    <ul class="mt-5 grid grid-cols-[repeat(auto-fit,minmax(min(14rem,100%),1fr))] gap-px">
       {items.map((i) => (
         <li class="group relative border border-line p-5 transition-colors hover:bg-paper">
           <p class="rotulo text-ink-3">{i.eyebrow}{i.codigo && <span class="ml-2 text-ink-3">{i.codigo}</span>}</p>

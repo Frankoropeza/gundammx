@@ -1,5 +1,5 @@
 ---
-titulo: "Gundam Card Game: Stardust Trails [GD06] se retrasa en Latinoamérica"
+titulo: "Stardust Trails [GD06] se retrasa en Latinoamérica"
 descripcion: Stardust Trails [GD06] tiene fecha del 30 de octubre en Estados Unidos. Bandai anunció un retraso en Latinoamérica y excluyó el set del Regional de CDMX.
 fecha: 2026-09-28
 categoria: lanzamientos

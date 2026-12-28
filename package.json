@@ -10,7 +10,7 @@
     "test": "node --test src/lib/*.test.mjs",
     "check": "astro check && npm run check:directorio",
     "build": "npm run check && astro build && npm run check:directorio:dist && pagefind --site dist",
-    "postbuild": "node scripts/build-id.mjs && node scripts/check-codigo.mjs && node scripts/check-anclas.mjs",
+    "postbuild": "node scripts/build-id.mjs && node scripts/check-codigo.mjs && node scripts/check-anclas.mjs && node scripts/check-url-shape.mjs && node scripts/check-links.mjs && node scripts/check-seo.mjs && node scripts/check-seo-titulos.mjs && node scripts/check-dist-content.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "check:directorio:avisos": "node scripts/check-directorio.mjs",

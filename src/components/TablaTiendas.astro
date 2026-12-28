@@ -8,7 +8,7 @@ const etiquetas = (g: GradoId[]) =>
   [...g].sort((a, b) => GRADOS[a].orden - GRADOS[b].orden).map((x) => GRADOS[x].etiqueta).join(' ');
 ---
 
-<div class="table-scroll">
+<div class="table-scroll" role="group" tabindex="0" aria-label="Tabla desplazable">
   <table>
     <caption class="sr-only">Comparativa de tiendas</caption>
     <thead>

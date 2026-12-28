@@ -26,6 +26,9 @@ export function schemaSitio(b: Base) {
   };
 }
 
+/** El dato estructurado dice lo mismo que se lee: sin etiquetas HTML. */
+const stripTags = (html: string) => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+
 export function schemaFAQ(items: { pregunta: string; respuesta: string }[]) {
   return {
     '@context': 'https://schema.org',
@@ -33,7 +36,7 @@ export function schemaFAQ(items: { pregunta: string; respuesta: string }[]) {
     mainEntity: items.map((i) => ({
       '@type': 'Question',
       name: i.pregunta,
-      acceptedAnswer: { '@type': 'Answer', text: i.respuesta },
+      acceptedAnswer: { '@type': 'Answer', text: stripTags(i.respuesta) },
     })),
   };
 }
@@ -389,7 +392,10 @@ export function tituloEditorial(titulo: string, tema?: string, respaldo = 'Gunda
 }
 
 /** Meta description de ficha: recorta el resumen y garantiza que la cola de marca quede completa. */
-export function descripcionFicha(resumen: string, cola: string, max = 112) {
-  const base = resumen.length > max ? `${resumen.slice(0, max).trimEnd().replace(/[.,;:]$/, '')}…` : resumen;
+export function descripcionFicha(resumen: string, cola: string) {
+  const max = 158 - cola.length;
+  const base = resumen.length > max
+    ? `${resumen.slice(0, max).replace(/\s+\S*$/, '').replace(/[.,;:—–-]+$/, '').trimEnd()}…`
+    : resumen;
   return `${base} ${cola}`;
 }

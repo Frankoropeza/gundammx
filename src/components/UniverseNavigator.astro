@@ -16,7 +16,7 @@ const { universos } = Astro.props;
   <ol class="rail-movil mt-6 md:mt-10 md:grid md:border-l md:border-t md:border-line md:grid-cols-2 lg:grid-cols-4" aria-label={`Universos: ${universos.length} universos`}>
     {universos.map((u, i) => (
       <li class:list={['card group relative p-6', i === 0 && 'md:col-span-2']}>
-        <span class="font-mono text-xs uppercase tracking-[0.14em] text-ink-2">{u.data.abreviatura.toUpperCase()}</span>
+        <span class="rotulo text-ink-2">{u.data.abreviatura.toUpperCase()}</span>
         <h3 class="display mt-7 text-2xl">
           <a href={`/universos/${u.id}/`} class="link-quiet after:absolute after:inset-0 after:content-['']">{u.data.nombre}</a>
         </h3>

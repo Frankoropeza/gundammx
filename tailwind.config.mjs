@@ -31,7 +31,7 @@ export default {
       },
       fontSize: {
         // Escala editorial: pasos claros, sin tamaños intermedios
-        xs: ['0.75rem', { lineHeight: '1.5' }],
+        xs: ['0.875rem', { lineHeight: '1.5' }],
         sm: ['0.875rem', { lineHeight: '1.55' }],
         base: ['1rem', { lineHeight: '1.6' }],
         lg: ['1.125rem', { lineHeight: '1.55' }],

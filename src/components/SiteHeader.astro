@@ -9,7 +9,7 @@ const activo = (href: string) => (href === '/' ? ruta === '/' : ruta.startsWith(
 
 <div class="border-b border-line bg-surface">
   <div class="grid-page flex h-9 items-center justify-between gap-6 overflow-hidden">
-    <p class="flex shrink-0 items-center gap-3 whitespace-nowrap font-mono text-[11px] uppercase tracking-[0.18em] text-ink-2">
+    <p class="flex shrink-0 items-center gap-3 whitespace-nowrap rotulo text-ink-2">
       <span class="text-ink">{SITE.nombreLargo}</span>
       <span aria-hidden="true" class="hidden text-ink-3 sm:inline lg:hidden 2xl:inline">·</span>
       <span class="hidden text-ink-3 sm:inline lg:hidden 2xl:inline">Archivo independiente del universo Gundam</span>
@@ -26,8 +26,8 @@ const activo = (href: string) => (href === '/' ? ruta === '/' : ruta.startsWith(
 
 <header class="sticky top-0 z-50 border-b border-line bg-paper/95 backdrop-blur-sm">
   <div class="grid-page flex h-14 items-center gap-2 min-[380px]:gap-3 sm:h-16 sm:gap-6">
-    <a href="/" class="flex shrink-0 items-baseline gap-3 py-2.5" aria-label="GUNDAMX, ir al inicio">
-      <span class="wordmark text-[1.5rem] leading-none max-[379px]:text-[1.3rem] sm:text-[1.65rem]">GUNDA<span class="mx">MX</span></span>
+    <a href="/" class="flex shrink-0 items-baseline gap-3 py-2.5">
+      <span class="wordmark text-[1.5rem] leading-none max-[379px]:text-[1.3rem] sm:text-[1.65rem]">GUNDA<span class="mx">MX</span></span><span class="sr-only">, inicio</span>
       <span class="hidden whitespace-nowrap rotulo text-ink-3 xl:inline">{SITE.descriptor}</span>
     </a>
 
@@ -46,18 +46,17 @@ const activo = (href: string) => (href === '/' ? ruta === '/' : ruta.startsWith(
       <a
         href="https://comunidad.gundam.mx/foro/"
         class="btn-primary min-h-10 px-3 max-[379px]:px-2.5 sm:px-4 lg:min-h-9"
-        aria-label="Foro de la comunidad Gundam México"
       >
-        <span class="font-mono text-xs uppercase tracking-[0.14em]">Foro</span>
+        <span class="rotulo">Foro<span class="sr-only"> de la comunidad Gundam México</span></span>
       </a>
-      <button type="button" data-abrir-busqueda class="btn-ghost h-11 min-h-11 w-11 shrink-0 px-0 max-[379px]:w-10 sm:w-auto sm:px-3" aria-label="Buscar, abrir búsqueda">
+      <button type="button" data-abrir-busqueda class="btn-ghost h-11 min-h-11 w-11 shrink-0 px-0 max-[379px]:w-10 sm:w-auto sm:px-3">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" class="h-5 w-5 lg:hidden" stroke="currentColor" stroke-width="1.75"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
-        <span class="hidden font-mono text-xs uppercase tracking-[0.14em] sm:inline">Buscar</span>
-        <kbd class="hidden rounded-sm border border-line px-1.5 font-mono text-[10px] text-ink-3 lg:inline">⌘K</kbd>
+        <span class="sr-only rotulo sm:not-sr-only">Buscar<span class="sr-only"> en el archivo</span></span>
+        <kbd aria-hidden="true" class="hidden rounded-sm border border-line px-1.5 font-mono text-xs text-ink-3 lg:inline">⌘K</kbd>
       </button>
-      <button id="menu-btn" type="button" class="btn-ghost h-11 min-h-11 w-11 shrink-0 px-0 max-[379px]:w-10 lg:hidden sm:w-auto sm:px-3" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
+      <button id="menu-btn" type="button" class="btn-ghost h-11 min-h-11 w-11 shrink-0 px-0 max-[379px]:w-10 lg:hidden sm:w-auto sm:px-3" aria-expanded="false" aria-controls="menu-movil">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" class="h-5 w-5" stroke="currentColor" stroke-width="1.75"><path class="menu-line menu-line-top origin-center transition-transform duration-150 motion-reduce:transition-none" d="M4 7h16"></path><path class="menu-line menu-line-middle origin-center transition-opacity duration-150 motion-reduce:transition-none" d="M4 12h16"></path><path class="menu-line menu-line-bottom origin-center transition-transform duration-150 motion-reduce:transition-none" d="M4 17h16"></path></svg>
-        <span class="sr-only sm:not-sr-only sm:ml-1 font-mono text-xs uppercase tracking-[0.14em]">Menú</span>
+        <span class="sr-only sm:not-sr-only sm:ml-1 rotulo">Menú</span>
       </button>
     </div>
   </div>
@@ -74,7 +73,7 @@ const activo = (href: string) => (href === '/' ? ruta === '/' : ruta.startsWith(
         </ul>
       </div>
       <div class="mt-7 grid gap-2">
-        <a href="https://comunidad.gundam.mx/foro/" class="btn-primary w-full"><span class="font-mono text-xs uppercase tracking-[0.14em]">Foro de la comunidad</span></a>
+        <a href="https://comunidad.gundam.mx/foro/" class="btn-primary w-full"><span class="rotulo">Foro de la comunidad</span></a>
         <button type="button" data-abrir-busqueda class="btn-secondary w-full">Buscar en el archivo</button>
       </div>
     </nav>
@@ -96,7 +95,6 @@ const activo = (href: string) => (href === '/' ? ruta === '/' : ruta.startsWith(
     menu.hidden = false;
     ajustarAlto();
     btn.setAttribute('aria-expanded', 'true');
-    btn.setAttribute('aria-label', 'Cerrar menú');
     document.documentElement.classList.add('overflow-hidden');
     menu.querySelector<HTMLAnchorElement>('a')?.focus();
   };
@@ -104,7 +102,6 @@ const activo = (href: string) => (href === '/' ? ruta === '/' : ruta.startsWith(
     if (!btn || !menu || menu.hidden) return;
     menu.hidden = true;
     btn.setAttribute('aria-expanded', 'false');
-    btn.setAttribute('aria-label', 'Abrir menú');
     document.documentElement.classList.remove('overflow-hidden');
     if (devolverFoco) btn.focus();
   };

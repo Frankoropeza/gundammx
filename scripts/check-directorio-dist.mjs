@@ -144,7 +144,8 @@ for (const d of docs) {
   for (const [i, bloque] of d.jsonld.entries()) {
     try {
       const obj = JSON.parse(bloque);
-      if (!obj['@context'] || !obj['@type']) err(d.url, `JSON-LD ${i + 1} sin @context o @type`);
+      const nodos = Array.isArray(obj['@graph']) ? obj['@graph'] : [obj];
+      if (!obj['@context'] || !nodos.length || nodos.some((n) => !n['@type'])) err(d.url, `JSON-LD ${i + 1} sin @context o @type`);
     } catch (e) {
       err(d.url, `JSON-LD ${i + 1} no parsea: ${e.message}`);
     }

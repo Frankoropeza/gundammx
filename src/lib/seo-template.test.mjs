@@ -15,8 +15,8 @@ test('la plantilla SEO habilita vistas previas grandes y metadatos sociales de a
 });
 
 test('el JSON-LD pasa por el serializador seguro compartido', () => {
-  assert.match(seo, /set:html=\{serializarJsonLd\(s\)\}/);
-  assert.doesNotMatch(seo, /set:html=\{JSON\.stringify\(s\)\}/);
+  assert.match(seo, /set:html=\{serializarJsonLd\(grafo\)\}/);
+  assert.doesNotMatch(seo, /set:html=\{JSON\.stringify\(grafo\)\}/);
 });
 
 test('el hero editorial entrega las imágenes de artículo en AVIF', () => {

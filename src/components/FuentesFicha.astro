@@ -33,7 +33,7 @@ const metodos: Record<string, string> = {
   {evidencias.length > 0 && (
     <>
       <h3 class="mt-8 text-xs text-ink-3">Qué comprobamos, dónde y cuándo</h3>
-      <div class="table-scroll mt-3">
+      <div class="table-scroll mt-3" role="group" tabindex="0" aria-label="Tabla desplazable">
         <table>
           <caption class="sr-only">Expediente de evidencia de esta ficha</caption>
           <thead><tr><th scope="col">Afirmación</th><th scope="col">Fuente</th><th scope="col">Consultada</th></tr></thead>

@@ -162,7 +162,9 @@ export function auditarDocumentoSeo(documento: DocumentoSeo, origen: string): Pr
   for (const [indice, bloque] of documento.jsonLd.entries()) {
     try {
       const schema = JSON.parse(bloque);
-      if (!schema['@context'] || !schema['@type']) {
+      // Un bloque puede ser un nodo suelto o un @graph; cada nodo declara su tipo.
+      const nodos: Record<string, unknown>[] = Array.isArray(schema['@graph']) ? schema['@graph'] : [schema];
+      if (!schema['@context'] || !nodos.length || nodos.some((n) => !n['@type'])) {
         problemas.push(problema('jsonld-incompleto', documento.url, `bloque ${indice + 1}`));
       }
     } catch (error) {

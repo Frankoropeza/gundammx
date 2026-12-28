@@ -1,10 +1,32 @@
 import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 
+/**
+ * Las tablas de los artículos se desplazan de lado en pantallas angostas. El contenedor
+ * recibe foco para poder moverlas con teclado, y la tabla conserva su semántica.
+ */
+function tablasConFoco() {
+  const envolver = (nodo) => {
+    if (!nodo.children) return;
+    nodo.children = nodo.children.map((hijo) => {
+      if (hijo.type !== 'element' || hijo.tagName !== 'table') { envolver(hijo); return hijo; }
+      return {
+        type: 'element',
+        tagName: 'div',
+        properties: { className: ['tabla-desliza'], role: 'group', tabIndex: 0, ariaLabel: 'Tabla desplazable' },
+        children: [hijo],
+      };
+    });
+  };
+  return envolver;
+}
+
 // El dominio nunca va en duro: se sobreescribe con PUBLIC_SITE_URL.
 // Requisito de arquitectura domain-agnostic del proyecto.
 export default defineConfig({
   site: process.env.PUBLIC_SITE_URL ?? 'https://gundam.mx',
+  // Todas las direcciones publicadas terminan en barra (canonical y sitemap).
+  trailingSlash: 'always',
   cacheDir: '.astro',
   vite: {
     // COD-05: ningún <script> ejecutable se incrusta en el HTML: los .js salen a
@@ -47,6 +69,7 @@ export default defineConfig({
     '/guias/como-saber-si-un-gunpla-es-original': '/articulos/como-saber-si-un-gunpla-es-original/',
   },
   markdown: {
+    rehypePlugins: [tablasConFoco],
     shikiConfig: { theme: 'github-dark' },
   },
 });

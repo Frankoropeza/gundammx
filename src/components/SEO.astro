@@ -31,6 +31,14 @@ const {
   etiquetas = [],
 } = Astro.props;
 
+/* Un solo bloque con @graph: los nodos se enlazan entre sí y el @context va una vez. */
+const grafo = {
+  '@context': 'https://schema.org',
+  '@graph': schemas.map((s) => {
+    const { '@context': _contexto, ...nodo } = s as Record<string, unknown>;
+    return nodo;
+  }),
+};
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 /* La marca solo se añade si cabe: por encima de 60 caracteres Google trunca el título
    y lo que se corta es precisamente la marca, que ya se muestra aparte como nombre del sitio. */
@@ -94,5 +102,5 @@ const modificadaIso = fechaIso(fechaModificacion ?? fechaPublicacion);
 <meta name="twitter:title" content={tituloCompleto} />
 <meta name="twitter:description" content={descripcionCompleta} />
 
-{schemas.map((s) => <script is:inline type="application/ld+json" set:html={serializarJsonLd(s)} />)}
+<script is:inline type="application/ld+json" set:html={serializarJsonLd(grafo)} />
 
