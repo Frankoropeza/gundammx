@@ -32,7 +32,7 @@ function esImagenPesada(src: string) {
 
 const servicioImagen: LocalImageService = {
   ...sharpService,
-  validateOptions(opciones, configuracion) {
+  validateOptions(opciones, configuracion, registro) {
     // Las imágenes para metadatos solicitan su propio formato o una calidad explícita.
     if (
       typeof opciones.src === 'object' &&
@@ -50,9 +50,9 @@ const servicioImagen: LocalImageService = {
           : String(opciones.src).split('?')[0].split('.').pop()?.toLowerCase();
       if (origen === 'avif') opciones.format = 'avif';
     }
-    return sharpService.validateOptions!(opciones, configuracion);
+    return sharpService.validateOptions!(opciones, configuracion, registro);
   },
-  transform(buffer, opciones, configuracion) {
+  transform(buffer, opciones, configuracion, registro) {
     if (opciones.width >= 1024 && opciones.format === 'avif' && Number(opciones.quality) === 50 && esImagenPesada(opciones.src)) {
       const { service } = configuracion;
       return sharpService.transform(buffer, opciones, {
@@ -64,9 +64,9 @@ const servicioImagen: LocalImageService = {
             avif: { ...service.config.avif, effort: 7, chromaSubsampling: '4:2:0' },
           },
         },
-      });
+      }, registro);
     }
-    return sharpService.transform(buffer, opciones, configuracion);
+    return sharpService.transform(buffer, opciones, configuracion, registro);
   },
 };
 

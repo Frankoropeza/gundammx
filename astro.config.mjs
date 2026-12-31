@@ -24,6 +24,9 @@ function tablasConFoco() {
 // El dominio nunca va en duro: se sobreescribe con PUBLIC_SITE_URL.
 // Requisito de arquitectura domain-agnostic del proyecto.
 export default defineConfig({
+  // Astro 7 cambió el valor inicial a 'jsx', que quita espacios entre texto y
+  // elementos en línea; true conserva el comportamiento de Astro 6.
+  compressHTML: true,
   site: process.env.PUBLIC_SITE_URL ?? 'https://gundam.mx',
   // Todas las direcciones publicadas terminan en barra (canonical y sitemap).
   trailingSlash: 'always',
